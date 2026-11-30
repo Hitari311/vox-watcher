@@ -1235,6 +1235,13 @@
       "seen_in": {
         "comingsoon": "2026-11-26T13:20:09+02:00"
       }
+    },
+    "monster-mia": {
+      "title": "Monster Mia",
+      "first_seen": "2026-11-30T08:00:10+02:00",
+      "seen_in": {
+        "comingsoon": "2026-11-30T08:00:10+02:00"
+      }
     }
   },
   "sources": {
@@ -1267,7 +1274,7 @@
       "changed": "2026-11-30T07:10:10+02:00"
     },
     "comingsoon": {
-      "hash": "82d46b1feb983e51fcde29d262b20cee0a42dd2cd46d29ea22cc47014945c109",
+      "hash": "2d85b2fac851b42d1003471ca930d5c17ad926b98e6d1e0ddabbb9c68112c8e0",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1282,13 +1289,14 @@
         "k-pop-the-debut",
         "mamsous-arabic",
         "maserati-the-brothers",
+        "monster-mia",
         "narnia-the-magicians-nephew",
         "spider-man-brand-new-brand-new-day",
         "the-angry-birds-movie-3",
         "the-beekeeper-2",
         "violent-night-2"
       ],
-      "changed": "2026-11-26T13:20:09+02:00"
+      "changed": "2026-11-30T08:00:10+02:00"
     },
     "showtimes:city-centre-alexandria": {
       "hash": "bee42fb59edfa0ea983575049be00f0fc4f73f1e71a1050752acdf9003da85e9",
@@ -1353,15 +1361,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-02",
-      "checked": "2026-11-30T07:55:13+02:00"
+      "checked": "2026-11-30T08:00:10+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-02",
-      "checked": "2026-11-30T07:55:13+02:00"
+      "checked": "2026-11-30T08:00:10+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-02",
-      "checked": "2026-11-30T07:55:13+02:00"
+      "checked": "2026-11-30T08:00:10+02:00"
     }
   }
 }
