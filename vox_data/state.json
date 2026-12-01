@@ -1281,7 +1281,7 @@
       "changed": "2026-12-01T09:00:21+02:00"
     },
     "comingsoon": {
-      "hash": "00ac118611d6a8a685a57374e371cfc7f83ab6a4570b2043804a3b299fb91fb8",
+      "hash": "88230abc20d4190ff405534450d19b3fc9983dc82b016052b9de47b6fdad4864",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1296,7 +1296,6 @@
         "k-pop-the-debut",
         "mamsous-arabic",
         "maserati-the-brothers",
-        "monster-mia",
         "narnia-the-magicians-nephew",
         "spider-man-brand-new-brand-new-day",
         "the-angry-birds-movie-3",
@@ -1304,7 +1303,7 @@
         "travellers-hell-arabic",
         "violent-night-2"
       ],
-      "changed": "2026-12-01T15:25:12+02:00"
+      "changed": "2026-12-01T16:20:10+02:00"
     },
     "showtimes:city-centre-alexandria": {
       "hash": "bee42fb59edfa0ea983575049be00f0fc4f73f1e71a1050752acdf9003da85e9",
@@ -1369,15 +1368,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-01T16:15:14+02:00"
+      "checked": "2026-12-01T16:20:10+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-01T16:15:14+02:00"
+      "checked": "2026-12-01T16:20:10+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-01T16:15:14+02:00"
+      "checked": "2026-12-01T16:20:10+02:00"
     }
   }
 }
