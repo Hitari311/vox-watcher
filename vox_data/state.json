@@ -1198,7 +1198,8 @@
         "comingsoon": "2026-11-20T08:05:09+02:00",
         "showtimes:mall-of-egypt": "2026-12-02T19:05:11+02:00",
         "whatson": "2026-12-02T19:15:12+02:00",
-        "showtimes:city-centre-almaza": "2026-12-02T20:05:11+02:00"
+        "showtimes:city-centre-almaza": "2026-12-02T20:05:11+02:00",
+        "showtimes:city-centre-alexandria": "2026-12-03T01:20:11+02:00"
       }
     },
     "focker-in-law": {
@@ -1309,17 +1310,19 @@
       "changed": "2026-12-02T22:00:13+02:00"
     },
     "showtimes:city-centre-alexandria": {
-      "hash": "93b8edce7349a4d89b672e06278559cca519d30bb44fcf84fc7a827ef1794664",
+      "hash": "c2110552fbbdb072fa341e3cb608d7f5f4c482c793970db4f95bd954758c1033",
       "slugs": [
         "focker-in-law",
         "hadoota-arabic",
         "hexed",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
+        "spider-man-brand-new-brand-new-day",
         "the-hunger-games-sunrise-on-the-reaping",
+        "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-02T20:35:12+02:00"
+      "changed": "2026-12-03T01:20:11+02:00"
     },
     "showtimes:city-centre-almaza": {
       "hash": "f32060b710f80e6db0fd69e1b43a036887b1686d64084d9efc00c28d2f1167d2",
@@ -1361,15 +1364,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-03T01:15:23+02:00"
+      "checked": "2026-12-03T01:20:11+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-03T01:15:23+02:00"
+      "checked": "2026-12-03T01:20:11+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-03T01:15:23+02:00"
+      "checked": "2026-12-03T01:20:11+02:00"
     }
   }
 }
