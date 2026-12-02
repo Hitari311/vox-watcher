@@ -407,7 +407,8 @@
       "seen_in": {
         "comingsoon": "2026-10-07T21:48:25+03:00",
         "showtimes:city-centre-alexandria": "2026-12-02T16:35:12+02:00",
-        "whatson": "2026-12-02T16:40:11+02:00"
+        "whatson": "2026-12-02T16:40:11+02:00",
+        "showtimes:mall-of-egypt": "2026-12-02T19:05:11+02:00"
       }
     },
     "wala-kan-ala-el-bal-arabic": {
@@ -686,7 +687,8 @@
       "title": "Maserati: The Brothers",
       "first_seen": "2026-10-29T10:35:11+03:00",
       "seen_in": {
-        "comingsoon": "2026-10-29T10:35:11+03:00"
+        "comingsoon": "2026-10-29T10:35:11+03:00",
+        "showtimes:mall-of-egypt": "2026-12-02T19:05:11+02:00"
       }
     },
     "ebenezer": {
@@ -1191,7 +1193,8 @@
       "title": "Spider-Man: (Brand New) Brand New Day",
       "first_seen": "2026-11-20T08:05:09+02:00",
       "seen_in": {
-        "comingsoon": "2026-11-20T08:05:09+02:00"
+        "comingsoon": "2026-11-20T08:05:09+02:00",
+        "showtimes:mall-of-egypt": "2026-12-02T19:05:11+02:00"
       }
     },
     "focker-in-law": {
@@ -1249,7 +1252,8 @@
       "title": "Traveller's Hell",
       "first_seen": "2026-12-01T15:25:12+02:00",
       "seen_in": {
-        "comingsoon": "2026-12-01T15:25:12+02:00"
+        "comingsoon": "2026-12-01T15:25:12+02:00",
+        "showtimes:mall-of-egypt": "2026-12-02T19:05:11+02:00"
       }
     }
   },
@@ -1337,7 +1341,7 @@
       "changed": "2026-12-02T18:00:17+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "68e2a241bf6c1c5cc1c5851f6254f58bed44734c7c0b60d849c76bc3b2f63df0",
+      "hash": "4c7fbb6f52982986895bc42d4011e217a5c75f8553978d92c52eafbeab67428b",
       "slugs": [
         "crypto-arabic",
         "ebenezer",
@@ -1347,28 +1351,32 @@
         "how-to-rob-a-bank",
         "i-play-rocky",
         "lela-bazit-khalis-arabic",
+        "maserati-the-brothers",
         "matloub-3a2eleyain-arabic",
         "sophia-arabic",
+        "spider-man-brand-new-brand-new-day",
         "the-cat-in-the-hat",
         "the-hunger-games-sunrise-on-the-reaping",
+        "travellers-hell-arabic",
+        "violent-night-2",
         "wala-kan-ala-el-bal-arabic",
         "you-can-see-everything"
       ],
-      "changed": "2026-12-02T18:00:17+02:00"
+      "changed": "2026-12-02T19:05:11+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T19:00:13+02:00"
+      "checked": "2026-12-02T19:05:11+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T19:00:13+02:00"
+      "checked": "2026-12-02T19:05:11+02:00"
     },
     "mall-of-egypt": {
-      "last_date": "2026-12-02",
-      "checked": "2026-12-02T19:00:13+02:00"
+      "last_date": "2026-12-08",
+      "checked": "2026-12-02T19:05:11+02:00"
     }
   }
 }
