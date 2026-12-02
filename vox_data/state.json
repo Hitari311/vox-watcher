@@ -1253,7 +1253,7 @@
   },
   "sources": {
     "whatson": {
-      "hash": "83044735997c2cc2e22f0538b906b4a8001689b74eef94ee84bafad51260b75b",
+      "hash": "7f410896a1af4577e741cdf588b6dca7840acc210080bbc159ec991a6d2bd831",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1268,14 +1268,13 @@
         "i-play-rocky",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
-        "paper-tiger",
         "sophia-arabic",
         "the-cat-in-the-hat",
         "the-hunger-games-sunrise-on-the-reaping",
         "wala-kan-ala-el-bal-arabic",
         "you-can-see-everything"
       ],
-      "changed": "2026-12-02T15:10:12+02:00"
+      "changed": "2026-12-02T15:55:13+02:00"
     },
     "comingsoon": {
       "hash": "88230abc20d4190ff405534450d19b3fc9983dc82b016052b9de47b6fdad4864",
@@ -1363,15 +1362,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T15:50:11+02:00"
+      "checked": "2026-12-02T15:55:13+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T15:50:11+02:00"
+      "checked": "2026-12-02T15:55:13+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T15:50:11+02:00"
+      "checked": "2026-12-02T15:55:13+02:00"
     }
   }
 }
