@@ -1316,9 +1316,8 @@
       "changed": "2026-12-01T16:20:10+02:00"
     },
     "showtimes:city-centre-alexandria": {
-      "hash": "081cc577cd71c385e1fa695fed64c5e0b326541d59af3ecc08944fabe3a5f84c",
+      "hash": "93b8edce7349a4d89b672e06278559cca519d30bb44fcf84fc7a827ef1794664",
       "slugs": [
-        "ebenezer",
         "focker-in-law",
         "hadoota-arabic",
         "hexed",
@@ -1327,10 +1326,10 @@
         "the-hunger-games-sunrise-on-the-reaping",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-02T18:00:17+02:00"
+      "changed": "2026-12-02T20:35:12+02:00"
     },
     "showtimes:city-centre-almaza": {
-      "hash": "1c9db013ee9ce07e71a6afb6584daf852c0656eb56341e3aa84ba49350c1e55d",
+      "hash": "54401988381d1b1777953bf134e264aae75506dfc6ea6ef152444b17c88666f8",
       "slugs": [
         "ebenezer",
         "focker-in-law",
@@ -1340,13 +1339,12 @@
         "i-play-rocky",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
-        "sophia-arabic",
         "spider-man-brand-new-brand-new-day",
         "the-hunger-games-sunrise-on-the-reaping",
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-02T20:10:13+02:00"
+      "changed": "2026-12-02T20:35:12+02:00"
     },
     "showtimes:mall-of-egypt": {
       "hash": "4c7fbb6f52982986895bc42d4011e217a5c75f8553978d92c52eafbeab67428b",
@@ -1376,15 +1374,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T20:30:22+02:00"
+      "checked": "2026-12-02T20:35:12+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T20:30:22+02:00"
+      "checked": "2026-12-02T20:35:12+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T20:30:22+02:00"
+      "checked": "2026-12-02T20:35:12+02:00"
     }
   }
 }
