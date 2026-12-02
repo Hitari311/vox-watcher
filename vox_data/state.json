@@ -1342,7 +1342,7 @@
       "changed": "2026-11-26T11:50:11+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "be8965778e2119f7fa0c787369c2cf660c00f20c81dcb82260aa64c82de7a180",
+      "hash": "cef05eb671aca4953e7388209926e146c1a871c185c690faa514fc20ce4669bd",
       "slugs": [
         "crypto-arabic",
         "ebenezer",
@@ -1356,26 +1356,25 @@
         "paper-tiger",
         "sophia-arabic",
         "the-cat-in-the-hat",
-        "the-cat-in-the-hat-arabic",
         "the-hunger-games-sunrise-on-the-reaping",
         "wala-kan-ala-el-bal-arabic",
         "you-can-see-everything"
       ],
-      "changed": "2026-11-26T00:00:13+02:00"
+      "changed": "2026-12-02T12:50:12+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T12:45:12+02:00"
+      "checked": "2026-12-02T12:50:12+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T12:45:12+02:00"
+      "checked": "2026-12-02T12:50:12+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T12:45:12+02:00"
+      "checked": "2026-12-02T12:50:12+02:00"
     }
   }
 }
