@@ -1255,7 +1255,7 @@
   },
   "sources": {
     "whatson": {
-      "hash": "b1281a56d7cc3ba6d9b494b6e8dafbc6a60231d0797637a1bd02c15424463fd6",
+      "hash": "7f410896a1af4577e741cdf588b6dca7840acc210080bbc159ec991a6d2bd831",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1273,11 +1273,10 @@
         "sophia-arabic",
         "the-cat-in-the-hat",
         "the-hunger-games-sunrise-on-the-reaping",
-        "violent-night-2",
         "wala-kan-ala-el-bal-arabic",
         "you-can-see-everything"
       ],
-      "changed": "2026-12-02T16:40:11+02:00"
+      "changed": "2026-12-02T18:00:17+02:00"
     },
     "comingsoon": {
       "hash": "88230abc20d4190ff405534450d19b3fc9983dc82b016052b9de47b6fdad4864",
@@ -1305,7 +1304,7 @@
       "changed": "2026-12-01T16:20:10+02:00"
     },
     "showtimes:city-centre-alexandria": {
-      "hash": "a03d27e62701a9a5342f6c9284bd1ab5932cceaea39b0d015e1ae6c1605772f1",
+      "hash": "081cc577cd71c385e1fa695fed64c5e0b326541d59af3ecc08944fabe3a5f84c",
       "slugs": [
         "ebenezer",
         "focker-in-law",
@@ -1314,12 +1313,30 @@
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
         "the-hunger-games-sunrise-on-the-reaping",
-        "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-02T16:35:12+02:00"
+      "changed": "2026-12-02T18:00:17+02:00"
     },
     "showtimes:city-centre-almaza": {
+      "hash": "13e4117c0fbd77cb2849c01fa0719a4e8a7a3c0d3cb8131e3949ee75c4d364e7",
+      "slugs": [
+        "ebenezer",
+        "focker-in-law",
+        "hadoota-arabic",
+        "hexed",
+        "how-to-rob-a-bank",
+        "i-play-rocky",
+        "lela-bazit-khalis-arabic",
+        "matloub-3a2eleyain-arabic",
+        "sophia-arabic",
+        "the-cat-in-the-hat",
+        "the-hunger-games-sunrise-on-the-reaping",
+        "wala-kan-ala-el-bal-arabic",
+        "you-can-see-everything"
+      ],
+      "changed": "2026-12-02T18:00:17+02:00"
+    },
+    "showtimes:mall-of-egypt": {
       "hash": "68e2a241bf6c1c5cc1c5851f6254f58bed44734c7c0b60d849c76bc3b2f63df0",
       "slugs": [
         "crypto-arabic",
@@ -1337,42 +1354,21 @@
         "wala-kan-ala-el-bal-arabic",
         "you-can-see-everything"
       ],
-      "changed": "2026-12-02T17:05:16+02:00"
-    },
-    "showtimes:mall-of-egypt": {
-      "hash": "cef05eb671aca4953e7388209926e146c1a871c185c690faa514fc20ce4669bd",
-      "slugs": [
-        "crypto-arabic",
-        "ebenezer",
-        "focker-in-law",
-        "hadoota-arabic",
-        "hexed",
-        "how-to-rob-a-bank",
-        "i-play-rocky",
-        "lela-bazit-khalis-arabic",
-        "matloub-3a2eleyain-arabic",
-        "paper-tiger",
-        "sophia-arabic",
-        "the-cat-in-the-hat",
-        "the-hunger-games-sunrise-on-the-reaping",
-        "wala-kan-ala-el-bal-arabic",
-        "you-can-see-everything"
-      ],
-      "changed": "2026-12-02T12:50:12+02:00"
+      "changed": "2026-12-02T18:00:17+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T17:55:13+02:00"
+      "checked": "2026-12-02T18:00:17+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T17:55:13+02:00"
+      "checked": "2026-12-02T18:00:17+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T17:55:13+02:00"
+      "checked": "2026-12-02T18:00:17+02:00"
     }
   }
 }
