@@ -405,7 +405,8 @@
       "title": "Violent Night 2",
       "first_seen": "2026-10-07T21:48:25+03:00",
       "seen_in": {
-        "comingsoon": "2026-10-07T21:48:25+03:00"
+        "comingsoon": "2026-10-07T21:48:25+03:00",
+        "showtimes:city-centre-alexandria": "2026-12-02T16:35:12+02:00"
       }
     },
     "wala-kan-ala-el-bal-arabic": {
@@ -1302,7 +1303,7 @@
       "changed": "2026-12-01T16:20:10+02:00"
     },
     "showtimes:city-centre-alexandria": {
-      "hash": "bee42fb59edfa0ea983575049be00f0fc4f73f1e71a1050752acdf9003da85e9",
+      "hash": "a03d27e62701a9a5342f6c9284bd1ab5932cceaea39b0d015e1ae6c1605772f1",
       "slugs": [
         "ebenezer",
         "focker-in-law",
@@ -1311,10 +1312,10 @@
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
         "the-hunger-games-sunrise-on-the-reaping",
-        "wala-kan-ala-el-bal-arabic",
-        "you-can-see-everything"
+        "violent-night-2",
+        "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-11-26T02:20:09+02:00"
+      "changed": "2026-12-02T16:35:12+02:00"
     },
     "showtimes:city-centre-almaza": {
       "hash": "dfcbc360b6714ba93dd06d308a9ece08370f648e8add678347898f3232d1fe19",
@@ -1361,16 +1362,16 @@
   },
   "schedule": {
     "city-centre-alexandria": {
-      "last_date": "2026-12-02",
-      "checked": "2026-12-02T16:30:15+02:00"
+      "last_date": "2026-12-09",
+      "checked": "2026-12-02T16:35:12+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T16:30:15+02:00"
+      "checked": "2026-12-02T16:35:12+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T16:30:15+02:00"
+      "checked": "2026-12-02T16:35:12+02:00"
     }
   }
 }
