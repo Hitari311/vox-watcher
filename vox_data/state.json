@@ -1360,15 +1360,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T18:55:22+02:00"
+      "checked": "2026-12-02T19:00:13+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T18:55:22+02:00"
+      "checked": "2026-12-02T19:00:13+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T18:55:22+02:00"
+      "checked": "2026-12-02T19:00:13+02:00"
     }
   }
 }
