@@ -1339,7 +1339,7 @@
       "changed": "2026-12-02T22:25:13+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "a69a7de0226dc464bda07fc5a7bf10e229f80a418b5f51ef90afc16eaf9d63e7",
+      "hash": "80760d14df7ad4edbb3e8fd8a82256978ae29ad69feb10f733d69108214b2d53",
       "slugs": [
         "ebenezer",
         "focker-in-law",
@@ -1356,24 +1356,23 @@
         "the-hunger-games-sunrise-on-the-reaping",
         "travellers-hell-arabic",
         "violent-night-2",
-        "wala-kan-ala-el-bal-arabic",
-        "you-can-see-everything"
+        "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-02T21:20:12+02:00"
+      "changed": "2026-12-02T22:45:22+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T22:40:13+02:00"
+      "checked": "2026-12-02T22:45:22+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T22:40:13+02:00"
+      "checked": "2026-12-02T22:45:22+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T22:40:13+02:00"
+      "checked": "2026-12-02T22:45:22+02:00"
     }
   }
 }
