@@ -1320,12 +1320,11 @@
       "changed": "2026-12-02T16:35:12+02:00"
     },
     "showtimes:city-centre-almaza": {
-      "hash": "dfcbc360b6714ba93dd06d308a9ece08370f648e8add678347898f3232d1fe19",
+      "hash": "68e2a241bf6c1c5cc1c5851f6254f58bed44734c7c0b60d849c76bc3b2f63df0",
       "slugs": [
         "crypto-arabic",
         "ebenezer",
         "focker-in-law",
-        "godzilla-minus-zero-japanese",
         "hadoota-arabic",
         "hexed",
         "how-to-rob-a-bank",
@@ -1338,7 +1337,7 @@
         "wala-kan-ala-el-bal-arabic",
         "you-can-see-everything"
       ],
-      "changed": "2026-12-02T15:40:17+02:00"
+      "changed": "2026-12-02T17:05:16+02:00"
     },
     "showtimes:mall-of-egypt": {
       "hash": "cef05eb671aca4953e7388209926e146c1a871c185c690faa514fc20ce4669bd",
@@ -1365,15 +1364,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T17:00:13+02:00"
+      "checked": "2026-12-02T17:05:16+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T17:00:13+02:00"
+      "checked": "2026-12-02T17:05:16+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T17:00:13+02:00"
+      "checked": "2026-12-02T17:05:16+02:00"
     }
   }
 }
