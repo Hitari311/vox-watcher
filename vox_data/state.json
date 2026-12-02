@@ -1330,7 +1330,7 @@
       "changed": "2026-12-02T18:00:17+02:00"
     },
     "showtimes:city-centre-almaza": {
-      "hash": "29e6c089004a87cdc6157ad28cf845753c968279170e9cebc5786eef6a1df280",
+      "hash": "1c9db013ee9ce07e71a6afb6584daf852c0656eb56341e3aa84ba49350c1e55d",
       "slugs": [
         "ebenezer",
         "focker-in-law",
@@ -1342,12 +1342,11 @@
         "matloub-3a2eleyain-arabic",
         "sophia-arabic",
         "spider-man-brand-new-brand-new-day",
-        "the-cat-in-the-hat",
         "the-hunger-games-sunrise-on-the-reaping",
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-02T20:05:11+02:00"
+      "changed": "2026-12-02T20:10:13+02:00"
     },
     "showtimes:mall-of-egypt": {
       "hash": "4c7fbb6f52982986895bc42d4011e217a5c75f8553978d92c52eafbeab67428b",
@@ -1377,15 +1376,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T20:05:11+02:00"
+      "checked": "2026-12-02T20:10:13+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T20:05:11+02:00"
+      "checked": "2026-12-02T20:10:13+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T20:05:11+02:00"
+      "checked": "2026-12-02T20:10:13+02:00"
     }
   }
 }
