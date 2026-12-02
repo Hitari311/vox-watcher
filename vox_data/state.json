@@ -1264,7 +1264,7 @@
   },
   "sources": {
     "whatson": {
-      "hash": "9035718b9766500dc9dd8c9c1309ab81b99921f4f23c4d3f8e531f7dac602d39",
+      "hash": "b11dd3f163d93fe423d69f303a6cee7f7417ea9a277d41d04f4a2cad0cd0891b",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1285,10 +1285,9 @@
         "the-hunger-games-sunrise-on-the-reaping",
         "travellers-hell-arabic",
         "violent-night-2",
-        "wala-kan-ala-el-bal-arabic",
-        "you-can-see-everything"
+        "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-02T19:30:13+02:00"
+      "changed": "2026-12-02T20:50:14+02:00"
     },
     "comingsoon": {
       "hash": "88230abc20d4190ff405534450d19b3fc9983dc82b016052b9de47b6fdad4864",
@@ -1374,15 +1373,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T20:45:13+02:00"
+      "checked": "2026-12-02T20:50:14+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T20:45:13+02:00"
+      "checked": "2026-12-02T20:50:14+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T20:45:13+02:00"
+      "checked": "2026-12-02T20:50:14+02:00"
     }
   }
 }
