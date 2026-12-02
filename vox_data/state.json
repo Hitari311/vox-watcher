@@ -1322,13 +1322,12 @@
       "changed": "2026-12-02T20:35:12+02:00"
     },
     "showtimes:city-centre-almaza": {
-      "hash": "9b55a5f5268a206ba80370e9c804d8febc4c57b40ccf5c9bf0125029d7dd1ed5",
+      "hash": "f32060b710f80e6db0fd69e1b43a036887b1686d64084d9efc00c28d2f1167d2",
       "slugs": [
         "ebenezer",
         "focker-in-law",
         "hadoota-arabic",
         "hexed",
-        "i-play-rocky",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
         "spider-man-brand-new-brand-new-day",
@@ -1336,7 +1335,7 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-02T22:25:13+02:00"
+      "changed": "2026-12-02T23:05:11+02:00"
     },
     "showtimes:mall-of-egypt": {
       "hash": "9672a9988696c30b00ec8ade726143244c27ac5671c3f8021d9b048140a4e51b",
@@ -1363,15 +1362,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T23:00:13+02:00"
+      "checked": "2026-12-02T23:05:11+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T23:00:13+02:00"
+      "checked": "2026-12-02T23:05:11+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T23:00:13+02:00"
+      "checked": "2026-12-02T23:05:11+02:00"
     }
   }
 }
