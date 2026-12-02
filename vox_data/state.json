@@ -1253,7 +1253,7 @@
   },
   "sources": {
     "whatson": {
-      "hash": "646bb26ac9ddc8d7e1b134fc7de4c68e6c047822bc69337c3a37d632e6c8e634",
+      "hash": "83044735997c2cc2e22f0538b906b4a8001689b74eef94ee84bafad51260b75b",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1262,7 +1262,6 @@
         "dune-part-three",
         "ebenezer",
         "focker-in-law",
-        "godzilla-minus-zero-japanese",
         "hadoota-arabic",
         "hexed",
         "how-to-rob-a-bank",
@@ -1276,7 +1275,7 @@
         "wala-kan-ala-el-bal-arabic",
         "you-can-see-everything"
       ],
-      "changed": "2026-12-02T13:40:12+02:00"
+      "changed": "2026-12-02T15:10:12+02:00"
     },
     "comingsoon": {
       "hash": "88230abc20d4190ff405534450d19b3fc9983dc82b016052b9de47b6fdad4864",
@@ -1365,15 +1364,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T15:05:11+02:00"
+      "checked": "2026-12-02T15:10:12+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T15:05:11+02:00"
+      "checked": "2026-12-02T15:10:12+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-02",
-      "checked": "2026-12-02T15:05:11+02:00"
+      "checked": "2026-12-02T15:10:12+02:00"
     }
   }
 }
