@@ -1338,7 +1338,7 @@
       "changed": "2026-12-02T23:05:11+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "9672a9988696c30b00ec8ade726143244c27ac5671c3f8021d9b048140a4e51b",
+      "hash": "510f3c727040a4e9d2b59f343ef6726328e6284642c81c4a75f3c3ec11c78e4c",
       "slugs": [
         "ebenezer",
         "focker-in-law",
@@ -1348,7 +1348,6 @@
         "lela-bazit-khalis-arabic",
         "maserati-the-brothers",
         "matloub-3a2eleyain-arabic",
-        "sophia-arabic",
         "spider-man-brand-new-brand-new-day",
         "the-cat-in-the-hat",
         "the-hunger-games-sunrise-on-the-reaping",
@@ -1356,21 +1355,21 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-02T23:00:13+02:00"
+      "changed": "2026-12-02T23:55:12+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T23:50:12+02:00"
+      "checked": "2026-12-02T23:55:12+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T23:50:12+02:00"
+      "checked": "2026-12-02T23:55:12+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T23:50:12+02:00"
+      "checked": "2026-12-02T23:55:12+02:00"
     }
   }
 }
