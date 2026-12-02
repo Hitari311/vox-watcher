@@ -1264,7 +1264,7 @@
   },
   "sources": {
     "whatson": {
-      "hash": "b11dd3f163d93fe423d69f303a6cee7f7417ea9a277d41d04f4a2cad0cd0891b",
+      "hash": "7f5c2598c8b9d5bb8b830ce3da91a68be3ddec337318f698843db77a8973600e",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1275,7 +1275,6 @@
         "hadoota-arabic",
         "hexed",
         "how-to-rob-a-bank",
-        "i-play-rocky",
         "lela-bazit-khalis-arabic",
         "maserati-the-brothers",
         "matloub-3a2eleyain-arabic",
@@ -1287,7 +1286,7 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-02T20:50:14+02:00"
+      "changed": "2026-12-02T21:05:11+02:00"
     },
     "comingsoon": {
       "hash": "88230abc20d4190ff405534450d19b3fc9983dc82b016052b9de47b6fdad4864",
@@ -1373,15 +1372,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T21:00:17+02:00"
+      "checked": "2026-12-02T21:05:11+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T21:00:17+02:00"
+      "checked": "2026-12-02T21:05:11+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T21:00:17+02:00"
+      "checked": "2026-12-02T21:05:11+02:00"
     }
   }
 }
