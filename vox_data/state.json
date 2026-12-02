@@ -1345,9 +1345,8 @@
       "changed": "2026-12-02T20:35:12+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "4c7fbb6f52982986895bc42d4011e217a5c75f8553978d92c52eafbeab67428b",
+      "hash": "a69a7de0226dc464bda07fc5a7bf10e229f80a418b5f51ef90afc16eaf9d63e7",
       "slugs": [
-        "crypto-arabic",
         "ebenezer",
         "focker-in-law",
         "hadoota-arabic",
@@ -1366,21 +1365,21 @@
         "wala-kan-ala-el-bal-arabic",
         "you-can-see-everything"
       ],
-      "changed": "2026-12-02T19:05:11+02:00"
+      "changed": "2026-12-02T21:20:12+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T21:15:11+02:00"
+      "checked": "2026-12-02T21:20:12+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T21:15:11+02:00"
+      "checked": "2026-12-02T21:20:12+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-02T21:15:11+02:00"
+      "checked": "2026-12-02T21:20:12+02:00"
     }
   }
 }
