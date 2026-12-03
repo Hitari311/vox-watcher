@@ -690,7 +690,8 @@
       "seen_in": {
         "comingsoon": "2026-10-29T10:35:11+03:00",
         "showtimes:mall-of-egypt": "2026-12-02T19:05:11+02:00",
-        "whatson": "2026-12-02T19:15:12+02:00"
+        "whatson": "2026-12-02T19:15:12+02:00",
+        "showtimes:city-centre-almaza": "2026-12-03T15:50:12+02:00"
       }
     },
     "ebenezer": {
@@ -1325,20 +1326,21 @@
       "changed": "2026-12-03T01:20:11+02:00"
     },
     "showtimes:city-centre-almaza": {
-      "hash": "f32060b710f80e6db0fd69e1b43a036887b1686d64084d9efc00c28d2f1167d2",
+      "hash": "f48047ec398295b5d3f49eaec7c3d9b74e329c0effe59598e0bdfc98db379570",
       "slugs": [
         "ebenezer",
         "focker-in-law",
         "hadoota-arabic",
         "hexed",
         "lela-bazit-khalis-arabic",
+        "maserati-the-brothers",
         "matloub-3a2eleyain-arabic",
         "spider-man-brand-new-brand-new-day",
         "the-hunger-games-sunrise-on-the-reaping",
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-02T23:05:11+02:00"
+      "changed": "2026-12-03T15:50:12+02:00"
     },
     "showtimes:mall-of-egypt": {
       "hash": "510f3c727040a4e9d2b59f343ef6726328e6284642c81c4a75f3c3ec11c78e4c",
@@ -1364,15 +1366,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-03T15:45:11+02:00"
+      "checked": "2026-12-03T15:50:12+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-03T15:45:11+02:00"
+      "checked": "2026-12-03T15:50:12+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-03T15:45:11+02:00"
+      "checked": "2026-12-03T15:50:12+02:00"
     }
   }
 }
