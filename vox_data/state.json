@@ -1344,12 +1344,13 @@
       "changed": "2026-12-03T16:20:12+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "a7f0456fc51b379ff1205a0be49e9288bf2a8686ebdfd0e7cfdc1fe265125cf5",
+      "hash": "510f3c727040a4e9d2b59f343ef6726328e6284642c81c4a75f3c3ec11c78e4c",
       "slugs": [
         "ebenezer",
         "focker-in-law",
         "hadoota-arabic",
         "hexed",
+        "how-to-rob-a-bank",
         "lela-bazit-khalis-arabic",
         "maserati-the-brothers",
         "matloub-3a2eleyain-arabic",
@@ -1360,21 +1361,21 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-03T16:55:21+02:00"
+      "changed": "2026-12-04T21:30:25+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-04T21:25:12+02:00"
+      "checked": "2026-12-04T21:30:25+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-04T21:25:12+02:00"
+      "checked": "2026-12-04T21:30:25+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-04T21:25:12+02:00"
+      "checked": "2026-12-04T21:30:25+02:00"
     }
   }
 }
