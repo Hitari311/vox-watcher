@@ -1262,6 +1262,13 @@
         "showtimes:mall-of-egypt": "2026-12-02T19:05:11+02:00",
         "whatson": "2026-12-02T19:15:12+02:00"
       }
+    },
+    "the-odyssey-re-release": {
+      "title": "The Odyssey (Re-Release)",
+      "first_seen": "2026-12-07T07:20:09+02:00",
+      "seen_in": {
+        "comingsoon": "2026-12-07T07:20:09+02:00"
+      }
     }
   },
   "sources": {
@@ -1290,7 +1297,7 @@
       "changed": "2026-12-02T21:50:11+02:00"
     },
     "comingsoon": {
-      "hash": "3d45c807b6a1349648f540341921cad8894737a244fa3f7b5ee73e2520f904a5",
+      "hash": "21b2f0d99959f510c124bdf681a3a49641d1393efd14e29833e42b2d3f21c144",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1306,9 +1313,10 @@
         "mamsous-arabic",
         "narnia-the-magicians-nephew",
         "the-angry-birds-movie-3",
-        "the-beekeeper-2"
+        "the-beekeeper-2",
+        "the-odyssey-re-release"
       ],
-      "changed": "2026-12-02T22:00:13+02:00"
+      "changed": "2026-12-07T07:20:09+02:00"
     },
     "showtimes:city-centre-alexandria": {
       "hash": "c2110552fbbdb072fa341e3cb608d7f5f4c482c793970db4f95bd954758c1033",
@@ -1367,15 +1375,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-07T07:15:10+02:00"
+      "checked": "2026-12-07T07:20:09+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-07T07:15:10+02:00"
+      "checked": "2026-12-07T07:20:09+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-07T07:15:10+02:00"
+      "checked": "2026-12-07T07:20:09+02:00"
     }
   }
 }
