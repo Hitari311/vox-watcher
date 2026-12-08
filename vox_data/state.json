@@ -229,7 +229,8 @@
       "first_seen": "2026-10-07T21:48:25+03:00",
       "seen_in": {
         "comingsoon": "2026-10-07T21:48:25+03:00",
-        "whatson": "2026-10-28T16:45:09+03:00"
+        "whatson": "2026-10-28T16:45:09+03:00",
+        "showtimes:city-centre-almaza": "2026-12-08T22:25:08+02:00"
       }
     },
     "avengers-doomsday-infinity-vision": {
@@ -237,7 +238,8 @@
       "first_seen": "2026-10-07T21:48:25+03:00",
       "seen_in": {
         "comingsoon": "2026-10-07T21:48:25+03:00",
-        "whatson": "2026-10-27T17:20:09+03:00"
+        "whatson": "2026-10-27T17:20:09+03:00",
+        "showtimes:city-centre-almaza": "2026-12-08T22:25:08+02:00"
       }
     },
     "children-of-blood-and-bone": {
@@ -671,7 +673,8 @@
       "first_seen": "2026-10-27T15:00:13+03:00",
       "seen_in": {
         "comingsoon": "2026-10-27T15:00:13+03:00",
-        "whatson": "2026-10-27T19:10:10+03:00"
+        "whatson": "2026-10-27T19:10:10+03:00",
+        "showtimes:city-centre-almaza": "2026-12-08T22:25:08+02:00"
       }
     },
     "moscow-cairo-arabic": {
@@ -1357,8 +1360,11 @@
       "changed": "2026-12-03T01:20:11+02:00"
     },
     "showtimes:city-centre-almaza": {
-      "hash": "fe670126808d81b3095f368fe61544302d781e2717bcb61b8810f7530dd8fd99",
+      "hash": "d91c7dbe2a688575ebbe1e58327be28defe67ec9c8f427ff94839aa1ffc06272",
       "slugs": [
+        "avengers-doomsday",
+        "avengers-doomsday-infinity-vision",
+        "dune-part-three",
         "ebenezer",
         "focker-in-law",
         "hadoota-arabic",
@@ -1372,7 +1378,7 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-03T16:20:12+02:00"
+      "changed": "2026-12-08T22:25:08+02:00"
     },
     "showtimes:mall-of-egypt": {
       "hash": "510f3c727040a4e9d2b59f343ef6726328e6284642c81c4a75f3c3ec11c78e4c",
@@ -1398,15 +1404,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-08T22:20:12+02:00"
+      "checked": "2026-12-08T22:25:08+02:00"
     },
     "city-centre-almaza": {
-      "last_date": "2026-12-09",
-      "checked": "2026-12-08T22:20:12+02:00"
+      "last_date": "2026-12-21",
+      "checked": "2026-12-08T22:25:08+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-08T22:20:12+02:00"
+      "checked": "2026-12-08T22:25:08+02:00"
     }
   }
 }
