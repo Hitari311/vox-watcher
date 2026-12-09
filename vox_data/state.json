@@ -1274,7 +1274,8 @@
       "first_seen": "2026-12-07T07:20:09+02:00",
       "seen_in": {
         "comingsoon": "2026-12-07T07:20:09+02:00",
-        "showtimes:mall-of-egypt": "2026-12-09T16:20:13+02:00"
+        "showtimes:mall-of-egypt": "2026-12-09T16:20:13+02:00",
+        "whatson": "2026-12-09T16:30:18+02:00"
       }
     },
     "moana-arabic": {
@@ -1289,7 +1290,8 @@
       "first_seen": "2026-12-08T14:50:23+02:00",
       "seen_in": {
         "comingsoon": "2026-12-08T14:50:23+02:00",
-        "showtimes:mall-of-egypt": "2026-12-09T16:20:13+02:00"
+        "showtimes:mall-of-egypt": "2026-12-09T16:20:13+02:00",
+        "whatson": "2026-12-09T16:30:18+02:00"
       }
     },
     "jumbo": {
@@ -1304,7 +1306,8 @@
       "first_seen": "2026-12-09T08:25:16+02:00",
       "seen_in": {
         "comingsoon": "2026-12-09T08:25:16+02:00",
-        "showtimes:mall-of-egypt": "2026-12-09T16:20:13+02:00"
+        "showtimes:mall-of-egypt": "2026-12-09T16:20:13+02:00",
+        "whatson": "2026-12-09T16:30:18+02:00"
       }
     },
     "bury-the-devil": {
@@ -1317,14 +1320,16 @@
   },
   "sources": {
     "whatson": {
-      "hash": "1ffab6cff9d8f010f50fa80805267293e61497e751e684877c044a6b14b5e006",
+      "hash": "6c2a845129547134dfc4fd1a20a66d443278c0fc157df8b8789046e1bd241137",
       "slugs": [
+        "above-the-below",
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
         "bts-world-tour-arirang-in-jakarta-live-viewing",
         "dune-part-three",
         "ebenezer",
         "focker-in-law",
+        "grin",
         "hadoota-arabic",
         "hexed",
         "how-to-rob-a-bank",
@@ -1334,11 +1339,12 @@
         "spider-man-brand-new-brand-new-day",
         "the-cat-in-the-hat",
         "the-hunger-games-sunrise-on-the-reaping",
+        "the-odyssey-re-release",
         "travellers-hell-arabic",
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-02T21:50:11+02:00"
+      "changed": "2026-12-09T16:30:18+02:00"
     },
     "comingsoon": {
       "hash": "5d89b4df67b8705662a9819502933c32f37b21f0471f98fc7fa7286d225f83fb",
@@ -1431,15 +1437,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-09T16:25:10+02:00"
+      "checked": "2026-12-09T16:30:18+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T16:25:10+02:00"
+      "checked": "2026-12-09T16:30:18+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T16:25:10+02:00"
+      "checked": "2026-12-09T16:30:18+02:00"
     }
   }
 }
