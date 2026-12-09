@@ -1116,14 +1116,16 @@
       "title": "Dune: Part One",
       "first_seen": "2026-11-17T15:45:11+02:00",
       "seen_in": {
-        "comingsoon": "2026-11-17T15:45:11+02:00"
+        "comingsoon": "2026-11-17T15:45:11+02:00",
+        "showtimes:city-centre-alexandria": "2026-12-09T23:50:09+02:00"
       }
     },
     "dune-part-two-re-release": {
       "title": "Dune: Part Two",
       "first_seen": "2026-11-17T15:45:11+02:00",
       "seen_in": {
-        "comingsoon": "2026-11-17T15:45:11+02:00"
+        "comingsoon": "2026-11-17T15:45:11+02:00",
+        "showtimes:city-centre-alexandria": "2026-12-09T23:50:09+02:00"
       }
     },
     "forgotten-island": {
@@ -1367,11 +1369,13 @@
       "changed": "2026-12-09T22:00:16+02:00"
     },
     "showtimes:city-centre-alexandria": {
-      "hash": "5f7dab5f0c29b5e65e4d718d0e53d5a38907fe2e7d994043ff9488f6545261fd",
+      "hash": "5831fd8413bcee78d870229da115057c9d6ec221cdd98df2bd131c5f01c27c22",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
+        "dune-part-one-re-release",
         "dune-part-three",
+        "dune-part-two-re-release",
         "hadoota-arabic",
         "hexed",
         "lela-bazit-khalis-arabic",
@@ -1382,7 +1386,7 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-09T21:35:11+02:00"
+      "changed": "2026-12-09T23:50:09+02:00"
     },
     "showtimes:city-centre-almaza": {
       "hash": "fb9e5b454a2569f9bd5fc0c981439935addf6be26c769612403048e8f63f0c26",
@@ -1429,15 +1433,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T23:45:10+02:00"
+      "checked": "2026-12-09T23:50:09+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T23:45:10+02:00"
+      "checked": "2026-12-09T23:50:09+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T23:45:10+02:00"
+      "checked": "2026-12-09T23:50:09+02:00"
     }
   }
 }
