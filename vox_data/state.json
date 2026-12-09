@@ -1404,7 +1404,7 @@
       "changed": "2026-12-09T23:30:12+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "925589d5fb55a5d7706a22171a994ac6f21b1a90013f09407669ceb8380637f1",
+      "hash": "b4f431d1a69db62d29bc515908dcd644ea23489b29a22b051a7cc4e2ab6da9ac",
       "slugs": [
         "above-the-below",
         "avengers-doomsday",
@@ -1415,7 +1415,6 @@
         "hadoota-arabic",
         "hexed",
         "lela-bazit-khalis-arabic",
-        "maserati-the-brothers",
         "matloub-3a2eleyain-arabic",
         "spider-man-brand-new-brand-new-day",
         "the-cat-in-the-hat",
@@ -1424,21 +1423,21 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-09T23:25:13+02:00"
+      "changed": "2026-12-09T23:35:10+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T23:30:12+02:00"
+      "checked": "2026-12-09T23:35:10+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T23:30:12+02:00"
+      "checked": "2026-12-09T23:35:10+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T23:30:12+02:00"
+      "checked": "2026-12-09T23:35:10+02:00"
     }
   }
 }
