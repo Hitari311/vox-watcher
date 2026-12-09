@@ -1335,7 +1335,7 @@
       "changed": "2026-12-02T21:50:11+02:00"
     },
     "comingsoon": {
-      "hash": "5d89b4df67b8705662a9819502933c32f37b21f0471f98fc7fa7286d225f83fb",
+      "hash": "d369d021933f78b458a457d0694c3e9a46a3aa847f1a9f410cca61c22a249487",
       "slugs": [
         "above-the-below",
         "avengers-doomsday",
@@ -1353,12 +1353,13 @@
         "jumbo",
         "k-pop-the-debut",
         "mamsous-arabic",
+        "moana-arabic",
         "narnia-the-magicians-nephew",
         "the-angry-birds-movie-3",
         "the-beekeeper-2",
         "the-odyssey-re-release"
       ],
-      "changed": "2026-12-09T15:35:10+02:00"
+      "changed": "2026-12-09T15:50:14+02:00"
     },
     "showtimes:city-centre-alexandria": {
       "hash": "c2110552fbbdb072fa341e3cb608d7f5f4c482c793970db4f95bd954758c1033",
@@ -1420,15 +1421,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-09T15:45:18+02:00"
+      "checked": "2026-12-09T15:50:14+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T15:45:18+02:00"
+      "checked": "2026-12-09T15:50:14+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-09T15:45:18+02:00"
+      "checked": "2026-12-09T15:50:14+02:00"
     }
   }
 }
