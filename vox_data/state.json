@@ -1405,13 +1405,12 @@
       "changed": "2026-12-09T21:15:09+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "81ae68863976feecc1644e2fa38ef9fa4c647aaf2148ea1060197ebec0553e26",
+      "hash": "925589d5fb55a5d7706a22171a994ac6f21b1a90013f09407669ceb8380637f1",
       "slugs": [
         "above-the-below",
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
         "dune-part-three",
-        "ebenezer",
         "focker-in-law",
         "grin",
         "hadoota-arabic",
@@ -1426,21 +1425,21 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-09T22:30:13+02:00"
+      "changed": "2026-12-09T23:25:13+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T23:20:12+02:00"
+      "checked": "2026-12-09T23:25:13+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T23:20:12+02:00"
+      "checked": "2026-12-09T23:25:13+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T23:20:12+02:00"
+      "checked": "2026-12-09T23:25:13+02:00"
     }
   }
 }
