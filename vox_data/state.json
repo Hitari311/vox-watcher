@@ -1385,7 +1385,7 @@
       "changed": "2026-12-09T21:35:11+02:00"
     },
     "showtimes:city-centre-almaza": {
-      "hash": "abe9602cfd684b7403f6d4883ecc4e29356f715e85575a3431aa3c83bc6e1d17",
+      "hash": "fb9e5b454a2569f9bd5fc0c981439935addf6be26c769612403048e8f63f0c26",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1393,7 +1393,6 @@
         "focker-in-law",
         "hadoota-arabic",
         "hexed",
-        "how-to-rob-a-bank",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
         "spider-man-brand-new-brand-new-day",
@@ -1402,7 +1401,7 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-09T21:15:09+02:00"
+      "changed": "2026-12-09T23:30:12+02:00"
     },
     "showtimes:mall-of-egypt": {
       "hash": "925589d5fb55a5d7706a22171a994ac6f21b1a90013f09407669ceb8380637f1",
@@ -1431,15 +1430,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T23:25:13+02:00"
+      "checked": "2026-12-09T23:30:12+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T23:25:13+02:00"
+      "checked": "2026-12-09T23:30:12+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T23:25:13+02:00"
+      "checked": "2026-12-09T23:30:12+02:00"
     }
   }
 }
