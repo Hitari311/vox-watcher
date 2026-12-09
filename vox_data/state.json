@@ -1348,30 +1348,23 @@
       "changed": "2026-12-09T21:40:12+02:00"
     },
     "comingsoon": {
-      "hash": "5d89b4df67b8705662a9819502933c32f37b21f0471f98fc7fa7286d225f83fb",
+      "hash": "09adabfba535cae461494c81ef91940e21cfefd1dd9dd2c37912c2aa0b5e6907",
       "slugs": [
-        "above-the-below",
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
         "bts-world-tour-arirang-in-jakarta-live-viewing",
-        "bury-the-devil",
         "children-of-blood-and-bone",
         "day-drinker",
-        "dune-part-one-re-release",
         "dune-part-three",
         "dune-part-three-preview-screening",
-        "dune-part-two-re-release",
-        "grin",
         "jumanji-open-world",
-        "jumbo",
         "k-pop-the-debut",
         "mamsous-arabic",
         "narnia-the-magicians-nephew",
         "the-angry-birds-movie-3",
-        "the-beekeeper-2",
-        "the-odyssey-re-release"
+        "the-beekeeper-2"
       ],
-      "changed": "2026-12-09T20:05:12+02:00"
+      "changed": "2026-12-09T22:00:16+02:00"
     },
     "showtimes:city-centre-alexandria": {
       "hash": "5f7dab5f0c29b5e65e4d718d0e53d5a38907fe2e7d994043ff9488f6545261fd",
@@ -1440,15 +1433,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T21:55:10+02:00"
+      "checked": "2026-12-09T22:00:16+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T21:55:10+02:00"
+      "checked": "2026-12-09T22:00:16+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T21:55:10+02:00"
+      "checked": "2026-12-09T22:00:16+02:00"
     }
   }
 }
