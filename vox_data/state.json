@@ -1320,7 +1320,7 @@
   },
   "sources": {
     "whatson": {
-      "hash": "6c2a845129547134dfc4fd1a20a66d443278c0fc157df8b8789046e1bd241137",
+      "hash": "39b15284f7a70fa4a887bdc558fb81a1cd2330c8ab865a454d3f716d4f35fd63",
       "slugs": [
         "above-the-below",
         "avengers-doomsday",
@@ -1340,11 +1340,10 @@
         "the-cat-in-the-hat",
         "the-hunger-games-sunrise-on-the-reaping",
         "the-odyssey-re-release",
-        "travellers-hell-arabic",
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-09T16:30:18+02:00"
+      "changed": "2026-12-09T18:30:12+02:00"
     },
     "comingsoon": {
       "hash": "5d89b4df67b8705662a9819502933c32f37b21f0471f98fc7fa7286d225f83fb",
@@ -1436,15 +1435,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-09T18:25:10+02:00"
+      "checked": "2026-12-09T18:30:12+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T18:25:10+02:00"
+      "checked": "2026-12-09T18:30:12+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T18:25:10+02:00"
+      "checked": "2026-12-09T18:30:12+02:00"
     }
   }
 }
