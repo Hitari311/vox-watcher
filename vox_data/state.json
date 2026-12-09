@@ -1405,7 +1405,7 @@
       "changed": "2026-12-09T21:15:09+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "2c2685ec575254fc849f580a21ed637f3d1ceb8d4026156228c387534691f95a",
+      "hash": "81ae68863976feecc1644e2fa38ef9fa4c647aaf2148ea1060197ebec0553e26",
       "slugs": [
         "above-the-below",
         "avengers-doomsday",
@@ -1416,7 +1416,6 @@
         "grin",
         "hadoota-arabic",
         "hexed",
-        "how-to-rob-a-bank",
         "lela-bazit-khalis-arabic",
         "maserati-the-brothers",
         "matloub-3a2eleyain-arabic",
@@ -1427,21 +1426,21 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-09T20:25:13+02:00"
+      "changed": "2026-12-09T22:30:13+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T22:25:14+02:00"
+      "checked": "2026-12-09T22:30:13+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T22:25:14+02:00"
+      "checked": "2026-12-09T22:30:13+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T22:25:14+02:00"
+      "checked": "2026-12-09T22:30:13+02:00"
     }
   }
 }
