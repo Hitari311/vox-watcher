@@ -230,7 +230,8 @@
       "seen_in": {
         "comingsoon": "2026-10-07T21:48:25+03:00",
         "whatson": "2026-10-28T16:45:09+03:00",
-        "showtimes:city-centre-almaza": "2026-12-08T22:25:08+02:00"
+        "showtimes:city-centre-almaza": "2026-12-08T22:25:08+02:00",
+        "showtimes:mall-of-egypt": "2026-12-09T16:20:13+02:00"
       }
     },
     "avengers-doomsday-infinity-vision": {
@@ -239,7 +240,8 @@
       "seen_in": {
         "comingsoon": "2026-10-07T21:48:25+03:00",
         "whatson": "2026-10-27T17:20:09+03:00",
-        "showtimes:city-centre-almaza": "2026-12-08T22:25:08+02:00"
+        "showtimes:city-centre-almaza": "2026-12-08T22:25:08+02:00",
+        "showtimes:mall-of-egypt": "2026-12-09T16:20:13+02:00"
       }
     },
     "children-of-blood-and-bone": {
@@ -674,7 +676,8 @@
       "seen_in": {
         "comingsoon": "2026-10-27T15:00:13+03:00",
         "whatson": "2026-10-27T19:10:10+03:00",
-        "showtimes:city-centre-almaza": "2026-12-08T22:25:08+02:00"
+        "showtimes:city-centre-almaza": "2026-12-08T22:25:08+02:00",
+        "showtimes:mall-of-egypt": "2026-12-09T16:20:13+02:00"
       }
     },
     "moscow-cairo-arabic": {
@@ -1270,7 +1273,8 @@
       "title": "The Odyssey (Re-Release)",
       "first_seen": "2026-12-07T07:20:09+02:00",
       "seen_in": {
-        "comingsoon": "2026-12-07T07:20:09+02:00"
+        "comingsoon": "2026-12-07T07:20:09+02:00",
+        "showtimes:mall-of-egypt": "2026-12-09T16:20:13+02:00"
       }
     },
     "moana-arabic": {
@@ -1284,7 +1288,8 @@
       "title": "Above the Below",
       "first_seen": "2026-12-08T14:50:23+02:00",
       "seen_in": {
-        "comingsoon": "2026-12-08T14:50:23+02:00"
+        "comingsoon": "2026-12-08T14:50:23+02:00",
+        "showtimes:mall-of-egypt": "2026-12-09T16:20:13+02:00"
       }
     },
     "jumbo": {
@@ -1298,7 +1303,8 @@
       "title": "Grin",
       "first_seen": "2026-12-09T08:25:16+02:00",
       "seen_in": {
-        "comingsoon": "2026-12-09T08:25:16+02:00"
+        "comingsoon": "2026-12-09T08:25:16+02:00",
+        "showtimes:mall-of-egypt": "2026-12-09T16:20:13+02:00"
       }
     },
     "bury-the-devil": {
@@ -1335,7 +1341,7 @@
       "changed": "2026-12-02T21:50:11+02:00"
     },
     "comingsoon": {
-      "hash": "d369d021933f78b458a457d0694c3e9a46a3aa847f1a9f410cca61c22a249487",
+      "hash": "5d89b4df67b8705662a9819502933c32f37b21f0471f98fc7fa7286d225f83fb",
       "slugs": [
         "above-the-below",
         "avengers-doomsday",
@@ -1353,20 +1359,18 @@
         "jumbo",
         "k-pop-the-debut",
         "mamsous-arabic",
-        "moana-arabic",
         "narnia-the-magicians-nephew",
         "the-angry-birds-movie-3",
         "the-beekeeper-2",
         "the-odyssey-re-release"
       ],
-      "changed": "2026-12-09T15:50:14+02:00"
+      "changed": "2026-12-09T16:20:13+02:00"
     },
     "showtimes:city-centre-alexandria": {
-      "hash": "c2110552fbbdb072fa341e3cb608d7f5f4c482c793970db4f95bd954758c1033",
+      "hash": "1f90db45b362da2a26e3d8f714471ee14a182d58410dcbbaa19fc409989fd2bc",
       "slugs": [
         "focker-in-law",
         "hadoota-arabic",
-        "hexed",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
         "spider-man-brand-new-brand-new-day",
@@ -1374,7 +1378,7 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-03T01:20:11+02:00"
+      "changed": "2026-12-09T16:20:13+02:00"
     },
     "showtimes:city-centre-almaza": {
       "hash": "d91c7dbe2a688575ebbe1e58327be28defe67ec9c8f427ff94839aa1ffc06272",
@@ -1398,10 +1402,15 @@
       "changed": "2026-12-08T22:25:08+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "510f3c727040a4e9d2b59f343ef6726328e6284642c81c4a75f3c3ec11c78e4c",
+      "hash": "a48c72cf5ed7d99c8d1a7f1a81a22f86217aef979f1d3aeee7980f95a467c9e1",
       "slugs": [
+        "above-the-below",
+        "avengers-doomsday",
+        "avengers-doomsday-infinity-vision",
+        "dune-part-three",
         "ebenezer",
         "focker-in-law",
+        "grin",
         "hadoota-arabic",
         "hexed",
         "how-to-rob-a-bank",
@@ -1411,25 +1420,26 @@
         "spider-man-brand-new-brand-new-day",
         "the-cat-in-the-hat",
         "the-hunger-games-sunrise-on-the-reaping",
+        "the-odyssey-re-release",
         "travellers-hell-arabic",
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-04T21:30:25+02:00"
+      "changed": "2026-12-09T16:20:13+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-09",
-      "checked": "2026-12-09T16:15:13+02:00"
+      "checked": "2026-12-09T16:20:13+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-22",
-      "checked": "2026-12-09T16:15:13+02:00"
+      "checked": "2026-12-09T16:20:13+02:00"
     },
     "mall-of-egypt": {
-      "last_date": "2026-12-09",
-      "checked": "2026-12-09T16:15:13+02:00"
+      "last_date": "2026-12-22",
+      "checked": "2026-12-09T16:20:13+02:00"
     }
   }
 }
