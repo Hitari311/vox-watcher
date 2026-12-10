@@ -1311,7 +1311,8 @@
       "seen_in": {
         "comingsoon": "2026-12-08T14:50:23+02:00",
         "showtimes:mall-of-egypt": "2026-12-10T11:10:19+02:00",
-        "whatson": "2026-12-10T11:15:11+02:00"
+        "whatson": "2026-12-10T11:15:11+02:00",
+        "showtimes:city-centre-almaza": "2026-12-10T11:35:11+02:00"
       }
     },
     "grin": {
@@ -1411,7 +1412,7 @@
       "changed": "2026-12-09T23:50:09+02:00"
     },
     "showtimes:city-centre-almaza": {
-      "hash": "fb9e5b454a2569f9bd5fc0c981439935addf6be26c769612403048e8f63f0c26",
+      "hash": "afa79db4b612221eda8f5c199ce456040b66ef43148ffda9e4c6a94c0239696c",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1419,6 +1420,7 @@
         "focker-in-law",
         "hadoota-arabic",
         "hexed",
+        "jumbo",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
         "spider-man-brand-new-brand-new-day",
@@ -1427,7 +1429,7 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-09T23:30:12+02:00"
+      "changed": "2026-12-10T11:35:11+02:00"
     },
     "showtimes:mall-of-egypt": {
       "hash": "cea0bd05a7e29eef8707d73f828914fa335acb31a64a7cf604ca002e007a79ea",
@@ -1460,15 +1462,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-10T11:30:14+02:00"
+      "checked": "2026-12-10T11:35:11+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-10T11:30:14+02:00"
+      "checked": "2026-12-10T11:35:11+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-10T11:30:14+02:00"
+      "checked": "2026-12-10T11:35:11+02:00"
     }
   }
 }
