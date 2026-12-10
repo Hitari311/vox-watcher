@@ -1325,6 +1325,13 @@
       "seen_in": {
         "comingsoon": "2026-12-09T09:05:09+02:00"
       }
+    },
+    "river": {
+      "title": "River",
+      "first_seen": "2026-12-10T09:45:10+02:00",
+      "seen_in": {
+        "comingsoon": "2026-12-10T09:45:10+02:00"
+      }
     }
   },
   "sources": {
@@ -1354,7 +1361,7 @@
       "changed": "2026-12-10T00:00:15+02:00"
     },
     "comingsoon": {
-      "hash": "9e264cb31b6875d9f3c56c9588619857f1f3a8b278981e98591b4925c48c59b6",
+      "hash": "ea6453aaed0d0e2118cb2a092844e94454fe434762fb918ad50bcb1d8d5b7916",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1368,10 +1375,11 @@
         "mamsous-arabic",
         "moana-arabic",
         "narnia-the-magicians-nephew",
+        "river",
         "the-angry-birds-movie-3",
         "the-beekeeper-2"
       ],
-      "changed": "2026-12-10T08:30:13+02:00"
+      "changed": "2026-12-10T09:45:10+02:00"
     },
     "showtimes:city-centre-alexandria": {
       "hash": "5831fd8413bcee78d870229da115057c9d6ec221cdd98df2bd131c5f01c27c22",
@@ -1438,15 +1446,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-10T09:35:13+02:00"
+      "checked": "2026-12-10T09:45:10+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-10T09:35:13+02:00"
+      "checked": "2026-12-10T09:45:10+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-10T09:35:13+02:00"
+      "checked": "2026-12-10T09:45:10+02:00"
     }
   }
 }
