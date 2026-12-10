@@ -1310,7 +1310,8 @@
       "first_seen": "2026-12-08T14:50:23+02:00",
       "seen_in": {
         "comingsoon": "2026-12-08T14:50:23+02:00",
-        "showtimes:mall-of-egypt": "2026-12-10T11:10:19+02:00"
+        "showtimes:mall-of-egypt": "2026-12-10T11:10:19+02:00",
+        "whatson": "2026-12-10T11:15:11+02:00"
       }
     },
     "grin": {
@@ -1327,7 +1328,8 @@
       "first_seen": "2026-12-09T09:05:09+02:00",
       "seen_in": {
         "comingsoon": "2026-12-09T09:05:09+02:00",
-        "showtimes:mall-of-egypt": "2026-12-10T11:10:19+02:00"
+        "showtimes:mall-of-egypt": "2026-12-10T11:10:19+02:00",
+        "whatson": "2026-12-10T11:15:11+02:00"
       }
     },
     "river": {
@@ -1340,19 +1342,22 @@
   },
   "sources": {
     "whatson": {
-      "hash": "7abc6378031dddb7a145b140f3114e67adf64dd7312b1c02886ba15b207dc3eb",
+      "hash": "848a568ebd10079c792a1071bbd5e29826d62b54c65530ffa38bfa296ae839a8",
       "slugs": [
         "above-the-below",
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
         "bts-world-tour-arirang-in-jakarta-live-viewing",
+        "bury-the-devil",
         "dune-part-one-re-release",
         "dune-part-three",
         "dune-part-two-re-release",
+        "ebenezer",
         "focker-in-law",
         "grin",
         "hadoota-arabic",
         "hexed",
+        "jumbo",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
         "spider-man-brand-new-brand-new-day",
@@ -1362,7 +1367,7 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-10T00:00:15+02:00"
+      "changed": "2026-12-10T11:15:11+02:00"
     },
     "comingsoon": {
       "hash": "c2630b625c8c22856b060c2208f4683777c6b390e87a9661c188cd1a61ab2e87",
@@ -1454,15 +1459,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-10T11:10:19+02:00"
+      "checked": "2026-12-10T11:15:11+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-10T11:10:19+02:00"
+      "checked": "2026-12-10T11:15:11+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-10T11:10:19+02:00"
+      "checked": "2026-12-10T11:15:11+02:00"
     }
   }
 }
