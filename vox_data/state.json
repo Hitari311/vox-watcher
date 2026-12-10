@@ -1119,7 +1119,8 @@
         "comingsoon": "2026-11-17T15:45:11+02:00",
         "showtimes:city-centre-alexandria": "2026-12-09T23:50:09+02:00",
         "whatson": "2026-12-10T00:00:15+02:00",
-        "showtimes:mall-of-egypt": "2026-12-10T11:10:19+02:00"
+        "showtimes:mall-of-egypt": "2026-12-10T11:10:19+02:00",
+        "showtimes:city-centre-almaza": "2026-12-10T12:40:12+02:00"
       }
     },
     "dune-part-two-re-release": {
@@ -1413,10 +1414,11 @@
       "changed": "2026-12-10T11:55:09+02:00"
     },
     "showtimes:city-centre-almaza": {
-      "hash": "afa79db4b612221eda8f5c199ce456040b66ef43148ffda9e4c6a94c0239696c",
+      "hash": "63de93ff05df0b29e47c2787684747795acb640fd40c062ea9f6ecac96558d0a",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
+        "dune-part-one-re-release",
         "dune-part-three",
         "focker-in-law",
         "hadoota-arabic",
@@ -1430,7 +1432,7 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-10T11:35:11+02:00"
+      "changed": "2026-12-10T12:40:12+02:00"
     },
     "showtimes:mall-of-egypt": {
       "hash": "cea0bd05a7e29eef8707d73f828914fa335acb31a64a7cf604ca002e007a79ea",
@@ -1463,15 +1465,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-10T12:35:11+02:00"
+      "checked": "2026-12-10T12:40:12+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-10T12:35:11+02:00"
+      "checked": "2026-12-10T12:40:12+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-10T12:35:11+02:00"
+      "checked": "2026-12-10T12:40:12+02:00"
     }
   }
 }
