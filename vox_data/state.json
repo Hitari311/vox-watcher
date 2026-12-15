@@ -1421,7 +1421,7 @@
       "changed": "2026-12-15T13:35:13+02:00"
     },
     "showtimes:city-centre-almaza": {
-      "hash": "afa79db4b612221eda8f5c199ce456040b66ef43148ffda9e4c6a94c0239696c",
+      "hash": "2ed633ce9fd9b857a588c0c2b98112d96dc514aa9873c9aa8430cde3d8ad3673",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1434,11 +1434,10 @@
         "matloub-3a2eleyain-arabic",
         "spider-man-brand-new-brand-new-day",
         "the-hunger-games-sunrise-on-the-reaping",
-        "the-odyssey-re-release",
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-15T12:15:13+02:00"
+      "changed": "2026-12-15T15:20:13+02:00"
     },
     "showtimes:mall-of-egypt": {
       "hash": "7c78209d3091c5289e8112cb7df265ecac36f0359c01e070da65b11ef7496432",
@@ -1470,15 +1469,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T15:15:18+02:00"
+      "checked": "2026-12-15T15:20:13+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T15:15:18+02:00"
+      "checked": "2026-12-15T15:20:13+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T15:15:18+02:00"
+      "checked": "2026-12-15T15:20:13+02:00"
     }
   }
 }
