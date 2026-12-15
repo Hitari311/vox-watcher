@@ -1353,7 +1353,7 @@
   },
   "sources": {
     "whatson": {
-      "hash": "c99382b3d0c7522a992b46829c15f549318bf8b78ffc413b954306c63383a267",
+      "hash": "c8b6756d5b5042d28b2379c2e34bf4cb0c715abfa0c589b0905ec5e88e28dd2e",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1367,13 +1367,12 @@
         "jumbo",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
-        "spider-man-brand-new-brand-new-day",
         "the-cat-in-the-hat",
         "the-hunger-games-sunrise-on-the-reaping",
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-15T20:30:11+02:00"
+      "changed": "2026-12-15T21:00:20+02:00"
     },
     "comingsoon": {
       "hash": "859f6755bdf11f73717310a4b54f85993b4efca5a74188c31483451454b6d3b8",
@@ -1457,15 +1456,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T20:50:14+02:00"
+      "checked": "2026-12-15T21:00:20+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T20:50:14+02:00"
+      "checked": "2026-12-15T21:00:20+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T20:50:14+02:00"
+      "checked": "2026-12-15T21:00:20+02:00"
     }
   }
 }
