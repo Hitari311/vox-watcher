@@ -1375,9 +1375,8 @@
       "changed": "2026-12-15T21:00:20+02:00"
     },
     "comingsoon": {
-      "hash": "859f6755bdf11f73717310a4b54f85993b4efca5a74188c31483451454b6d3b8",
+      "hash": "5b294dc0e801bb9cbcd22b2b6568a8a6661e58b779fb34b4774f132b9997755d",
       "slugs": [
-        "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
         "bts-world-tour-arirang-in-jakarta-live-viewing",
         "children-of-blood-and-bone",
@@ -1392,7 +1391,7 @@
         "the-angry-birds-movie-3",
         "the-beekeeper-2"
       ],
-      "changed": "2026-12-15T07:20:11+02:00"
+      "changed": "2026-12-15T22:00:11+02:00"
     },
     "showtimes:city-centre-alexandria": {
       "hash": "832b9dc024ab679dd12d56ddff0406499844b88aa5134c2e06f431b52a896f36",
@@ -1455,15 +1454,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T21:55:11+02:00"
+      "checked": "2026-12-15T22:00:11+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T21:55:11+02:00"
+      "checked": "2026-12-15T22:00:11+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T21:55:11+02:00"
+      "checked": "2026-12-15T22:00:11+02:00"
     }
   }
 }
