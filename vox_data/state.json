@@ -1342,6 +1342,13 @@
       "seen_in": {
         "comingsoon": "2026-12-10T09:45:10+02:00"
       }
+    },
+    "sonic-the-hedgehog-4": {
+      "title": "Sonic The Hedgehog 4",
+      "first_seen": "2026-12-15T07:20:11+02:00",
+      "seen_in": {
+        "comingsoon": "2026-12-15T07:20:11+02:00"
+      }
     }
   },
   "sources": {
@@ -1374,7 +1381,7 @@
       "changed": "2026-12-10T11:15:11+02:00"
     },
     "comingsoon": {
-      "hash": "c134a9b0e1432296749075d75129e8a8ed24071de3da2455c10b2a7b8b9c6057",
+      "hash": "859f6755bdf11f73717310a4b54f85993b4efca5a74188c31483451454b6d3b8",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1387,10 +1394,11 @@
         "mamsous-arabic",
         "narnia-the-magicians-nephew",
         "river",
+        "sonic-the-hedgehog-4",
         "the-angry-birds-movie-3",
         "the-beekeeper-2"
       ],
-      "changed": "2026-12-14T22:00:13+02:00"
+      "changed": "2026-12-15T07:20:11+02:00"
     },
     "showtimes:city-centre-alexandria": {
       "hash": "98d0e69c135b341efdb8179ff33ff734984e4fe6d8916eab209a7f8b85137d1d",
@@ -1466,15 +1474,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T07:15:12+02:00"
+      "checked": "2026-12-15T07:20:11+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T07:15:12+02:00"
+      "checked": "2026-12-15T07:20:11+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T07:15:12+02:00"
+      "checked": "2026-12-15T07:20:11+02:00"
     }
   }
 }
