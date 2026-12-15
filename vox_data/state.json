@@ -1441,7 +1441,7 @@
       "changed": "2026-12-15T12:15:13+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "cea0bd05a7e29eef8707d73f828914fa335acb31a64a7cf604ca002e007a79ea",
+      "hash": "7c78209d3091c5289e8112cb7df265ecac36f0359c01e070da65b11ef7496432",
       "slugs": [
         "above-the-below",
         "avengers-doomsday",
@@ -1449,7 +1449,6 @@
         "bury-the-devil",
         "dune-part-one-re-release",
         "dune-part-three",
-        "dune-part-two-re-release",
         "ebenezer",
         "focker-in-law",
         "grin",
@@ -1465,21 +1464,21 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-10T11:10:19+02:00"
+      "changed": "2026-12-15T14:25:20+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T14:20:12+02:00"
+      "checked": "2026-12-15T14:25:20+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T14:20:12+02:00"
+      "checked": "2026-12-15T14:25:20+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T14:20:12+02:00"
+      "checked": "2026-12-15T14:25:20+02:00"
     }
   }
 }
