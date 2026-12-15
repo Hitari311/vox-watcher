@@ -1396,7 +1396,7 @@
       "changed": "2026-12-15T07:20:11+02:00"
     },
     "showtimes:city-centre-alexandria": {
-      "hash": "0945c706a7bd0c1617fb4b8334ae48363fc8bb3fb0dc8573c3b473f779cb76d3",
+      "hash": "832b9dc024ab679dd12d56ddff0406499844b88aa5134c2e06f431b52a896f36",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1405,10 +1405,9 @@
         "hadoota-arabic",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
-        "the-hunger-games-sunrise-on-the-reaping",
-        "wala-kan-ala-el-bal-arabic"
+        "the-hunger-games-sunrise-on-the-reaping"
       ],
-      "changed": "2026-12-15T19:50:12+02:00"
+      "changed": "2026-12-15T20:50:14+02:00"
     },
     "showtimes:city-centre-almaza": {
       "hash": "2ed633ce9fd9b857a588c0c2b98112d96dc514aa9873c9aa8430cde3d8ad3673",
@@ -1458,15 +1457,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T20:45:11+02:00"
+      "checked": "2026-12-15T20:50:14+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T20:45:11+02:00"
+      "checked": "2026-12-15T20:50:14+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T20:45:11+02:00"
+      "checked": "2026-12-15T20:50:14+02:00"
     }
   }
 }
