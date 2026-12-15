@@ -1428,9 +1428,8 @@
       "changed": "2026-12-15T15:20:13+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "a0ad7151077cd0348569a4b43e523ab2c368050b3569f3958d3f01cdd998d883",
+      "hash": "4ed8881e797cfa034f832387ddda28283bd9914979ae3e1f9594bc23ac8cc24d",
       "slugs": [
-        "above-the-below",
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
         "bury-the-devil",
@@ -1450,21 +1449,21 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-15T18:30:11+02:00"
+      "changed": "2026-12-15T21:30:10+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T21:25:14+02:00"
+      "checked": "2026-12-15T21:30:10+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T21:25:14+02:00"
+      "checked": "2026-12-15T21:30:10+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-15T21:25:14+02:00"
+      "checked": "2026-12-15T21:30:10+02:00"
     }
   }
 }
