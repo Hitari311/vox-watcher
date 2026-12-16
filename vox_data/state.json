@@ -1374,13 +1374,12 @@
   },
   "sources": {
     "whatson": {
-      "hash": "0e2df3eaa8ce72f6cc1365db11bcd64ef78450a5681bffc68fe53797382278a9",
+      "hash": "952f39f9e0da3094aee736aa4cfd1467d0ef28a8d7a90c27a9a6a21e292061a5",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
         "bts-world-tour-arirang-in-jakarta-live-viewing",
         "dune-part-three",
-        "ebenezer",
         "hadoota-arabic",
         "hexed",
         "lela-bazit-khalis-arabic",
@@ -1390,7 +1389,7 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-16T18:15:12+02:00"
+      "changed": "2026-12-16T18:45:10+02:00"
     },
     "comingsoon": {
       "hash": "c18a108643064d06a754ac2674f6b3784713edba96f86e63eb28de01499b60fd",
@@ -1462,15 +1461,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T18:40:10+02:00"
+      "checked": "2026-12-16T18:45:10+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T18:40:10+02:00"
+      "checked": "2026-12-16T18:45:10+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T18:40:10+02:00"
+      "checked": "2026-12-16T18:45:10+02:00"
     }
   }
 }
