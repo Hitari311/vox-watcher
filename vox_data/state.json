@@ -1374,7 +1374,7 @@
   },
   "sources": {
     "whatson": {
-      "hash": "b90612b5cd4786b2012e37ab252a478fcf921addf5c1a5be0a7086e310b29ec6",
+      "hash": "0e2df3eaa8ce72f6cc1365db11bcd64ef78450a5681bffc68fe53797382278a9",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1383,7 +1383,6 @@
         "ebenezer",
         "hadoota-arabic",
         "hexed",
-        "jumbo",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
         "the-cat-in-the-hat",
@@ -1391,7 +1390,7 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-16T16:10:12+02:00"
+      "changed": "2026-12-16T18:15:12+02:00"
     },
     "comingsoon": {
       "hash": "c18a108643064d06a754ac2674f6b3784713edba96f86e63eb28de01499b60fd",
@@ -1463,15 +1462,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T18:10:11+02:00"
+      "checked": "2026-12-16T18:15:12+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T18:10:11+02:00"
+      "checked": "2026-12-16T18:15:12+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T18:10:11+02:00"
+      "checked": "2026-12-16T18:15:12+02:00"
     }
   }
 }
