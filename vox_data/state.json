@@ -1356,6 +1356,13 @@
       "seen_in": {
         "comingsoon": "2026-12-16T11:05:12+02:00"
       }
+    },
+    "visitation": {
+      "title": "Visitation",
+      "first_seen": "2026-12-16T12:05:09+02:00",
+      "seen_in": {
+        "comingsoon": "2026-12-16T12:05:09+02:00"
+      }
     }
   },
   "sources": {
@@ -1381,7 +1388,7 @@
       "changed": "2026-12-15T22:30:11+02:00"
     },
     "comingsoon": {
-      "hash": "b5fb1fb1ecf0c00cf08fe055d58d9076766e0d1c39b4b313b2164e3f364f78d1",
+      "hash": "c18a108643064d06a754ac2674f6b3784713edba96f86e63eb28de01499b60fd",
       "slugs": [
         "artificial",
         "bts-world-tour-arirang-in-jakarta-live-viewing",
@@ -1395,9 +1402,10 @@
         "river",
         "sonic-the-hedgehog-4",
         "the-angry-birds-movie-3",
-        "the-beekeeper-2"
+        "the-beekeeper-2",
+        "visitation"
       ],
-      "changed": "2026-12-16T11:05:12+02:00"
+      "changed": "2026-12-16T12:05:09+02:00"
     },
     "showtimes:city-centre-alexandria": {
       "hash": "7d167334b836760017491f4fc0f8c8e2d00bc977085ed13cb4cb6d1d6e50fb22",
@@ -1451,15 +1459,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T12:00:11+02:00"
+      "checked": "2026-12-16T12:05:09+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T12:00:11+02:00"
+      "checked": "2026-12-16T12:05:09+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T12:00:11+02:00"
+      "checked": "2026-12-16T12:05:09+02:00"
     }
   }
 }
