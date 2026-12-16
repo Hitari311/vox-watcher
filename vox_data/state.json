@@ -1436,33 +1436,32 @@
       "changed": "2026-12-16T20:10:23+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "c96209841578f72ffd38d332c41566617e063e020206ab74dd43291207c5f798",
+      "hash": "d6df45932d45cc2bef8cce30dc6327e1248565cbe30443ddc9355da87e78196d",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
         "dune-part-three",
         "hadoota-arabic",
-        "hexed",
         "lela-bazit-khalis-arabic",
         "the-hunger-games-sunrise-on-the-reaping",
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-16T22:15:13+02:00"
+      "changed": "2026-12-16T22:40:29+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T22:35:11+02:00"
+      "checked": "2026-12-16T22:40:29+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T22:35:11+02:00"
+      "checked": "2026-12-16T22:40:29+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T22:35:11+02:00"
+      "checked": "2026-12-16T22:40:29+02:00"
     }
   }
 }
