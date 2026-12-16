@@ -1374,7 +1374,7 @@
   },
   "sources": {
     "whatson": {
-      "hash": "cd618bc6a4c6b35ac42466a6c16faf09fa5596561f2d86fd321109c4b6f91e2b",
+      "hash": "14b885f1a19d86583be869f8913ee847ed9d5f236054708409f1d95ccc88debe",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1384,10 +1384,11 @@
         "hexed",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
+        "the-cat-in-the-hat",
         "the-hunger-games-sunrise-on-the-reaping",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-16T21:20:11+02:00"
+      "changed": "2026-12-17T01:25:18+02:00"
     },
     "comingsoon": {
       "hash": "f8c22d8779740a54cf8c04d122ea9c067b7743c21626efc7f5d115a92b39fe8c",
@@ -1436,27 +1437,34 @@
       "changed": "2026-12-16T20:10:23+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "edf0679fd6b20ada107e4e0a6f4b981a5be736b6640ddb7b631196d1387f5cb8",
+      "hash": "cd814eae02722dfe6a787c8ec874ce209b95eda993993dab193077d417695e4f",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
-        "dune-part-three"
+        "dune-part-three",
+        "hadoota-arabic",
+        "hexed",
+        "lela-bazit-khalis-arabic",
+        "matloub-3a2eleyain-arabic",
+        "the-cat-in-the-hat",
+        "the-hunger-games-sunrise-on-the-reaping",
+        "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-17T00:00:11+02:00"
+      "changed": "2026-12-17T01:25:18+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-17T01:20:11+02:00"
+      "checked": "2026-12-17T01:25:18+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-17T01:20:11+02:00"
+      "checked": "2026-12-17T01:25:18+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-17T01:20:11+02:00"
+      "checked": "2026-12-17T01:25:18+02:00"
     }
   }
 }
