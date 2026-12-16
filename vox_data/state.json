@@ -1437,7 +1437,7 @@
       "changed": "2026-12-16T20:10:23+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "ec60981bb316aa20496f096aa6b9de57c0ebdec46ccb0710c3a1550f8dd4a1f7",
+      "hash": "ecdb4fca1654440eeb3e62904c65ec4b3d32bbc82a7f951deaae286158b94904",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1445,27 +1445,26 @@
         "hadoota-arabic",
         "hexed",
         "lela-bazit-khalis-arabic",
-        "matloub-3a2eleyain-arabic",
         "the-cat-in-the-hat",
         "the-hunger-games-sunrise-on-the-reaping",
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-16T20:40:12+02:00"
+      "changed": "2026-12-16T21:41:27+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T21:35:11+02:00"
+      "checked": "2026-12-16T21:41:27+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T21:35:11+02:00"
+      "checked": "2026-12-16T21:41:27+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T21:35:11+02:00"
+      "checked": "2026-12-16T21:41:27+02:00"
     }
   }
 }
