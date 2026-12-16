@@ -1374,7 +1374,7 @@
   },
   "sources": {
     "whatson": {
-      "hash": "952f39f9e0da3094aee736aa4cfd1467d0ef28a8d7a90c27a9a6a21e292061a5",
+      "hash": "7525cc8cf4a4bf702f57cecd8e8650f30378ae371c3a42ebd0c9694190faa489",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1384,12 +1384,11 @@
         "hexed",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
-        "the-cat-in-the-hat",
         "the-hunger-games-sunrise-on-the-reaping",
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-16T18:45:10+02:00"
+      "changed": "2026-12-16T20:10:23+02:00"
     },
     "comingsoon": {
       "hash": "c18a108643064d06a754ac2674f6b3784713edba96f86e63eb28de01499b60fd",
@@ -1424,20 +1423,19 @@
       "changed": "2026-12-15T23:25:10+02:00"
     },
     "showtimes:city-centre-almaza": {
-      "hash": "e2b598af3d1fbd05a78d39c6ee37a15ef9eaed3b1fadb0327b6dfb05213b64e9",
+      "hash": "d270269661f6e1264a46cb80c817dbbafad8ca1ad05fac2f3a3b68c75a9dd8da",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
         "dune-part-three",
         "hadoota-arabic",
         "hexed",
-        "jumbo",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
         "the-hunger-games-sunrise-on-the-reaping",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-15T23:55:11+02:00"
+      "changed": "2026-12-16T20:10:23+02:00"
     },
     "showtimes:mall-of-egypt": {
       "hash": "992f497ed8d9e79a4f82114f4b5dd42294778767a9f3c9853acde4acb57bca06",
@@ -1461,15 +1459,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T20:05:13+02:00"
+      "checked": "2026-12-16T20:10:23+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T20:05:13+02:00"
+      "checked": "2026-12-16T20:10:23+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T20:05:13+02:00"
+      "checked": "2026-12-16T20:10:23+02:00"
     }
   }
 }
