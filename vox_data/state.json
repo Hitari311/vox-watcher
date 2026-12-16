@@ -1442,7 +1442,7 @@
       "changed": "2026-12-15T23:55:11+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "46f824a36fdb55f9188d5ed8125c7361aaeef2aada985a1dd1796add86d270f4",
+      "hash": "c1b897c5d87abe13961552d49531198b6059d13297b7e1dbc9b6a7df2df3d408",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1451,6 +1451,7 @@
         "focker-in-law",
         "hadoota-arabic",
         "hexed",
+        "jumbo",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
         "the-cat-in-the-hat",
@@ -1458,21 +1459,21 @@
         "violent-night-2",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-16T17:15:13+02:00"
+      "changed": "2026-12-16T17:20:10+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T17:15:13+02:00"
+      "checked": "2026-12-16T17:20:10+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T17:15:13+02:00"
+      "checked": "2026-12-16T17:20:10+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-16T17:15:13+02:00"
+      "checked": "2026-12-16T17:20:10+02:00"
     }
   }
 }
