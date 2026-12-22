@@ -1377,6 +1377,13 @@
       "seen_in": {
         "comingsoon": "2026-12-21T07:15:27+02:00"
       }
+    },
+    "al-deif-11-arabic": {
+      "title": "Al Deif 11",
+      "first_seen": "2026-12-22T07:20:30+02:00",
+      "seen_in": {
+        "comingsoon": "2026-12-22T07:20:30+02:00"
+      }
     }
   },
   "sources": {
@@ -1398,8 +1405,9 @@
       "changed": "2026-12-17T01:25:18+02:00"
     },
     "comingsoon": {
-      "hash": "b4df74534099386214f7da04af651bd3b3582ae6ce123b1ad6055d44930e9625",
+      "hash": "5e695dab3ecad2734b401d6f7232a352aa26d73c762856eb05e5999872fabacc",
       "slugs": [
+        "al-deif-11-arabic",
         "artificial",
         "bts-world-tour-arirang-in-jakarta-live-viewing",
         "children-of-blood-and-bone",
@@ -1415,7 +1423,7 @@
         "the-beekeeper-2",
         "visitation"
       ],
-      "changed": "2026-12-21T07:15:27+02:00"
+      "changed": "2026-12-22T07:20:30+02:00"
     },
     "showtimes:city-centre-alexandria": {
       "hash": "7d167334b836760017491f4fc0f8c8e2d00bc977085ed13cb4cb6d1d6e50fb22",
@@ -1464,15 +1472,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-22T07:15:18+02:00"
+      "checked": "2026-12-22T07:20:30+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-22T07:15:18+02:00"
+      "checked": "2026-12-22T07:20:30+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-22T07:15:18+02:00"
+      "checked": "2026-12-22T07:20:30+02:00"
     }
   }
 }
