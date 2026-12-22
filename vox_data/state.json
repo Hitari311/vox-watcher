@@ -1384,6 +1384,13 @@
       "seen_in": {
         "comingsoon": "2026-12-22T07:20:30+02:00"
       }
+    },
+    "king-hindi": {
+      "title": "King",
+      "first_seen": "2026-12-22T08:00:28+02:00",
+      "seen_in": {
+        "comingsoon": "2026-12-22T08:00:28+02:00"
+      }
     }
   },
   "sources": {
@@ -1405,7 +1412,7 @@
       "changed": "2026-12-17T01:25:18+02:00"
     },
     "comingsoon": {
-      "hash": "5e695dab3ecad2734b401d6f7232a352aa26d73c762856eb05e5999872fabacc",
+      "hash": "ff70a5faf24556ac822a8ea4b54b7d1eefe6fbcb39d5b588dcb4d639843a77fe",
       "slugs": [
         "al-deif-11-arabic",
         "artificial",
@@ -1414,6 +1421,7 @@
         "day-drinker",
         "jumanji-open-world",
         "k-pop-the-debut",
+        "king-hindi",
         "mamsous-arabic",
         "narnia-the-magicians-nephew",
         "river",
@@ -1423,7 +1431,7 @@
         "the-beekeeper-2",
         "visitation"
       ],
-      "changed": "2026-12-22T07:20:30+02:00"
+      "changed": "2026-12-22T08:00:28+02:00"
     },
     "showtimes:city-centre-alexandria": {
       "hash": "7d167334b836760017491f4fc0f8c8e2d00bc977085ed13cb4cb6d1d6e50fb22",
@@ -1472,15 +1480,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-22T07:55:15+02:00"
+      "checked": "2026-12-22T08:00:28+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-22T07:55:15+02:00"
+      "checked": "2026-12-22T08:00:28+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-22T07:55:15+02:00"
+      "checked": "2026-12-22T08:00:28+02:00"
     }
   }
 }
