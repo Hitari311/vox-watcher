@@ -1513,3 +1513,8 @@ time_cairo,weekday,source,added,removed,last_modified,etag
 2026-12-23T19:05:51+02:00,Wednesday,showtimes:mall-of-egypt,,the-cat-in-the-hat,,
 2026-12-23T19:45:47+02:00,Wednesday,dates:mall-of-egypt,2026-12-25,,,
 2026-12-23T19:45:47+02:00,Wednesday,showtimes:mall-of-egypt,a-mouse-hunt-for-christmas;al-deif-11-arabic;jumanji-open-world;king-hindi;the-angry-birds-movie-3;the-angry-birds-movie-3-arabic,,,
+2026-12-23T19:55:17+02:00,Wednesday,whatson,a-mouse-hunt-for-christmas;al-deif-11-arabic;king-hindi,,,
+2026-12-23T19:55:33+02:00,Wednesday,dates:city-centre-alexandria,2026-12-24,,,
+2026-12-23T19:55:33+02:00,Wednesday,showtimes:city-centre-alexandria,jumanji-open-world,,,
+2026-12-23T19:56:23+02:00,Wednesday,dates:mall-of-egypt,2026-12-26;2026-12-27;2026-12-28;2026-12-29;2026-12-30,,,
+2026-12-23T19:56:23+02:00,Wednesday,showtimes:mall-of-egypt,bts-world-tour-arirang-in-jakarta-live-viewing,,,
