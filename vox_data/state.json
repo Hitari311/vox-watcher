@@ -1426,11 +1426,10 @@
       "changed": "2026-12-17T01:25:18+02:00"
     },
     "comingsoon": {
-      "hash": "122d65499f5e8cfbec95db63565283fab392e16b4b5ed52c3ffea3b8b8d71a8e",
+      "hash": "f273ae48df70efc7e76634976f96f221d5dc46f3efacc0c532444724840926d0",
       "slugs": [
         "a-mouse-hunt-for-christmas",
         "al-deif-11-arabic",
-        "artificial-preview-screening",
         "bts-world-tour-arirang-in-jakarta-live-viewing",
         "children-of-blood-and-bone",
         "day-drinker",
@@ -1446,7 +1445,7 @@
         "the-beekeeper-2",
         "visitation"
       ],
-      "changed": "2026-12-23T11:50:16+02:00"
+      "changed": "2026-12-23T12:47:08+02:00"
     },
     "showtimes:city-centre-alexandria": {
       "hash": "7d167334b836760017491f4fc0f8c8e2d00bc977085ed13cb4cb6d1d6e50fb22",
@@ -1495,15 +1494,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-23T12:45:14+02:00"
+      "checked": "2026-12-23T12:47:08+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-24",
-      "checked": "2026-12-23T12:45:14+02:00"
+      "checked": "2026-12-23T12:47:08+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-23T12:45:14+02:00"
+      "checked": "2026-12-23T12:47:08+02:00"
     }
   }
 }
