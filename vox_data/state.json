@@ -1467,17 +1467,16 @@
       "changed": "2026-12-23T22:00:13+02:00"
     },
     "showtimes:city-centre-alexandria": {
-      "hash": "f7da542eaee943040b16d60a10ef482ac8747286b1b332425e724f0b71af4342",
+      "hash": "e57138205fb3c91d661ab5871fe0f208c9b986f9c340623274286d588230f6ee",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
         "bts-world-tour-arirang-in-jakarta-live-viewing",
         "dune-part-three",
         "hadoota-arabic",
-        "jumanji-open-world",
-        "lela-bazit-khalis-arabic"
+        "jumanji-open-world"
       ],
-      "changed": "2026-12-23T21:10:21+02:00"
+      "changed": "2026-12-23T23:20:12+02:00"
     },
     "showtimes:city-centre-almaza": {
       "hash": "7073c5e9411bd50cb56c774d4877fee69b1f7409e95701a02383e260fb006f56",
@@ -1523,15 +1522,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-23T23:15:14+02:00"
+      "checked": "2026-12-23T23:20:12+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-23T23:15:14+02:00"
+      "checked": "2026-12-23T23:20:12+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-23T23:15:14+02:00"
+      "checked": "2026-12-23T23:20:12+02:00"
     }
   }
 }
