@@ -1459,16 +1459,15 @@
       "changed": "2026-12-23T14:50:14+02:00"
     },
     "showtimes:city-centre-alexandria": {
-      "hash": "7d167334b836760017491f4fc0f8c8e2d00bc977085ed13cb4cb6d1d6e50fb22",
+      "hash": "997cfe890be3ca29ed395c9fd36af36128cf8a446de902dc821b761d4bb06148",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
         "dune-part-three",
         "hadoota-arabic",
-        "lela-bazit-khalis-arabic",
-        "the-hunger-games-sunrise-on-the-reaping"
+        "lela-bazit-khalis-arabic"
       ],
-      "changed": "2026-12-15T23:25:10+02:00"
+      "changed": "2026-12-23T16:20:15+02:00"
     },
     "showtimes:city-centre-almaza": {
       "hash": "7073c5e9411bd50cb56c774d4877fee69b1f7409e95701a02383e260fb006f56",
@@ -1508,15 +1507,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-23T16:15:15+02:00"
+      "checked": "2026-12-23T16:20:15+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-23T16:15:15+02:00"
+      "checked": "2026-12-23T16:20:15+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-23T16:15:15+02:00"
+      "checked": "2026-12-23T16:20:15+02:00"
     }
   }
 }
