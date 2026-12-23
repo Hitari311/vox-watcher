@@ -1391,6 +1391,13 @@
       "seen_in": {
         "comingsoon": "2026-12-22T08:00:28+02:00"
       }
+    },
+    "a-mouse-hunt-for-christmas": {
+      "title": "A Mouse Hunt For Christmas",
+      "first_seen": "2026-12-23T08:25:15+02:00",
+      "seen_in": {
+        "comingsoon": "2026-12-23T08:25:15+02:00"
+      }
     }
   },
   "sources": {
@@ -1412,8 +1419,9 @@
       "changed": "2026-12-17T01:25:18+02:00"
     },
     "comingsoon": {
-      "hash": "ff70a5faf24556ac822a8ea4b54b7d1eefe6fbcb39d5b588dcb4d639843a77fe",
+      "hash": "184247d91c44d9be9c42a9ed9d89a0d9a7c5d7df4da3c374c589b0c83c6d4465",
       "slugs": [
+        "a-mouse-hunt-for-christmas",
         "al-deif-11-arabic",
         "artificial",
         "bts-world-tour-arirang-in-jakarta-live-viewing",
@@ -1431,7 +1439,7 @@
         "the-beekeeper-2",
         "visitation"
       ],
-      "changed": "2026-12-22T08:00:28+02:00"
+      "changed": "2026-12-23T08:25:15+02:00"
     },
     "showtimes:city-centre-alexandria": {
       "hash": "7d167334b836760017491f4fc0f8c8e2d00bc977085ed13cb4cb6d1d6e50fb22",
@@ -1480,15 +1488,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-23T08:20:13+02:00"
+      "checked": "2026-12-23T08:25:15+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-24",
-      "checked": "2026-12-23T08:20:13+02:00"
+      "checked": "2026-12-23T08:25:15+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-23T08:20:13+02:00"
+      "checked": "2026-12-23T08:25:15+02:00"
     }
   }
 }
