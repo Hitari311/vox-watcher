@@ -658,7 +658,9 @@
       "title": "Jumanji: Open World",
       "first_seen": "2026-10-22T13:00:10+03:00",
       "seen_in": {
-        "comingsoon": "2026-10-22T13:00:10+03:00"
+        "comingsoon": "2026-10-22T13:00:10+03:00",
+        "whatson": "2026-12-23T14:10:18+02:00",
+        "showtimes:city-centre-almaza": "2026-12-23T14:10:18+02:00"
       }
     },
     "hope-korean": {
@@ -1409,7 +1411,7 @@
   },
   "sources": {
     "whatson": {
-      "hash": "14b885f1a19d86583be869f8913ee847ed9d5f236054708409f1d95ccc88debe",
+      "hash": "f2aaca087887070653d9ab5481a7ca1b02eef04cd93edea8066ebf4115c6e9d3",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1417,13 +1419,14 @@
         "dune-part-three",
         "hadoota-arabic",
         "hexed",
+        "jumanji-open-world",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
         "the-cat-in-the-hat",
         "the-hunger-games-sunrise-on-the-reaping",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-17T01:25:18+02:00"
+      "changed": "2026-12-23T14:10:18+02:00"
     },
     "comingsoon": {
       "hash": "f273ae48df70efc7e76634976f96f221d5dc46f3efacc0c532444724840926d0",
@@ -1460,19 +1463,20 @@
       "changed": "2026-12-15T23:25:10+02:00"
     },
     "showtimes:city-centre-almaza": {
-      "hash": "d270269661f6e1264a46cb80c817dbbafad8ca1ad05fac2f3a3b68c75a9dd8da",
+      "hash": "95ce6a3e824105d834ef0d29415a739c90fdf32b5e2e1a127d7aad75db58c0f8",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
         "dune-part-three",
         "hadoota-arabic",
         "hexed",
+        "jumanji-open-world",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
         "the-hunger-games-sunrise-on-the-reaping",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-16T20:10:23+02:00"
+      "changed": "2026-12-23T14:10:18+02:00"
     },
     "showtimes:mall-of-egypt": {
       "hash": "cd814eae02722dfe6a787c8ec874ce209b95eda993993dab193077d417695e4f",
@@ -1494,15 +1498,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-23T14:05:37+02:00"
+      "checked": "2026-12-23T14:10:18+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-24",
-      "checked": "2026-12-23T14:05:37+02:00"
+      "checked": "2026-12-23T14:10:18+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-23T14:05:37+02:00"
+      "checked": "2026-12-23T14:10:18+02:00"
     }
   }
 }
