@@ -660,7 +660,8 @@
       "seen_in": {
         "comingsoon": "2026-10-22T13:00:10+03:00",
         "whatson": "2026-12-23T14:10:18+02:00",
-        "showtimes:city-centre-almaza": "2026-12-23T14:10:18+02:00"
+        "showtimes:city-centre-almaza": "2026-12-23T14:10:18+02:00",
+        "showtimes:mall-of-egypt": "2026-12-23T19:45:14+02:00"
       }
     },
     "hope-korean": {
@@ -1076,7 +1077,8 @@
       "seen_in": {
         "comingsoon": "2026-11-12T14:50:11+02:00",
         "whatson": "2026-12-23T16:00:14+02:00",
-        "showtimes:city-centre-almaza": "2026-12-23T16:00:14+02:00"
+        "showtimes:city-centre-almaza": "2026-12-23T16:00:14+02:00",
+        "showtimes:mall-of-egypt": "2026-12-23T19:45:14+02:00"
       }
     },
     "crypto-arabic": {
@@ -1382,28 +1384,32 @@
       "seen_in": {
         "comingsoon": "2026-12-21T07:15:27+02:00",
         "whatson": "2026-12-23T16:00:14+02:00",
-        "showtimes:city-centre-almaza": "2026-12-23T16:00:14+02:00"
+        "showtimes:city-centre-almaza": "2026-12-23T16:00:14+02:00",
+        "showtimes:mall-of-egypt": "2026-12-23T19:45:14+02:00"
       }
     },
     "al-deif-11-arabic": {
       "title": "Al Deif 11",
       "first_seen": "2026-12-22T07:20:30+02:00",
       "seen_in": {
-        "comingsoon": "2026-12-22T07:20:30+02:00"
+        "comingsoon": "2026-12-22T07:20:30+02:00",
+        "showtimes:mall-of-egypt": "2026-12-23T19:45:14+02:00"
       }
     },
     "king-hindi": {
       "title": "King",
       "first_seen": "2026-12-22T08:00:28+02:00",
       "seen_in": {
-        "comingsoon": "2026-12-22T08:00:28+02:00"
+        "comingsoon": "2026-12-22T08:00:28+02:00",
+        "showtimes:mall-of-egypt": "2026-12-23T19:45:14+02:00"
       }
     },
     "a-mouse-hunt-for-christmas": {
       "title": "A Mouse Hunt For Christmas",
       "first_seen": "2026-12-23T08:25:15+02:00",
       "seen_in": {
-        "comingsoon": "2026-12-23T08:25:15+02:00"
+        "comingsoon": "2026-12-23T08:25:15+02:00",
+        "showtimes:mall-of-egypt": "2026-12-23T19:45:14+02:00"
       }
     },
     "artificial-preview-screening": {
@@ -1487,33 +1493,39 @@
       "changed": "2026-12-23T16:00:14+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "d270269661f6e1264a46cb80c817dbbafad8ca1ad05fac2f3a3b68c75a9dd8da",
+      "hash": "f22367093badd0310496a431bde902e2a14d00ab084679e14eb7e5469172ee6e",
       "slugs": [
+        "a-mouse-hunt-for-christmas",
+        "al-deif-11-arabic",
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
         "dune-part-three",
         "hadoota-arabic",
         "hexed",
+        "jumanji-open-world",
+        "king-hindi",
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
+        "the-angry-birds-movie-3",
+        "the-angry-birds-movie-3-arabic",
         "the-hunger-games-sunrise-on-the-reaping",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-23T19:05:15+02:00"
+      "changed": "2026-12-23T19:45:14+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-23T19:40:17+02:00"
+      "checked": "2026-12-23T19:45:14+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-23T19:40:17+02:00"
+      "checked": "2026-12-23T19:45:14+02:00"
     },
     "mall-of-egypt": {
-      "last_date": "2026-12-23",
-      "checked": "2026-12-23T19:40:17+02:00"
+      "last_date": "2026-12-25",
+      "checked": "2026-12-23T19:45:14+02:00"
     }
   }
 }
