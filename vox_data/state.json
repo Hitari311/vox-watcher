@@ -1416,7 +1416,7 @@
   },
   "sources": {
     "whatson": {
-      "hash": "8cfb6777970a42c3c54bce95fced40c85e77120508caa319eb8a6142ba22fe8c",
+      "hash": "fd55f1d10e0785eaf1a754c482c19f26492672001baa1582c80731ba29a6abb9",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1429,11 +1429,10 @@
         "matloub-3a2eleyain-arabic",
         "the-angry-birds-movie-3",
         "the-angry-birds-movie-3-arabic",
-        "the-cat-in-the-hat",
         "the-hunger-games-sunrise-on-the-reaping",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-23T16:00:14+02:00"
+      "changed": "2026-12-23T17:15:16+02:00"
     },
     "comingsoon": {
       "hash": "184247d91c44d9be9c42a9ed9d89a0d9a7c5d7df4da3c374c589b0c83c6d4465",
@@ -1507,15 +1506,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-23T17:10:36+02:00"
+      "checked": "2026-12-23T17:15:16+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-23T17:10:36+02:00"
+      "checked": "2026-12-23T17:15:16+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-23",
-      "checked": "2026-12-23T17:10:36+02:00"
+      "checked": "2026-12-23T17:15:16+02:00"
     }
   }
 }
