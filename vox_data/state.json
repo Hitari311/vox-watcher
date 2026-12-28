@@ -1427,6 +1427,13 @@
       "seen_in": {
         "comingsoon": "2026-12-23T11:50:16+02:00"
       }
+    },
+    "pendulum": {
+      "title": "Pendulum",
+      "first_seen": "2026-12-28T06:50:34+02:00",
+      "seen_in": {
+        "comingsoon": "2026-12-28T06:50:34+02:00"
+      }
     }
   },
   "sources": {
@@ -1453,7 +1460,7 @@
       "changed": "2026-12-23T19:55:16+02:00"
     },
     "comingsoon": {
-      "hash": "e66922e8e9d7e4b65135d70c84b1f54446757bf20f7ec8c04f1e10c0c27f9293",
+      "hash": "10ec64365a846c64e2221b2951272c5243be982dd898a8f86c74712ddfc73fc1",
       "slugs": [
         "artificial",
         "bts-world-tour-arirang-in-jakarta-live-viewing",
@@ -1462,12 +1469,13 @@
         "k-pop-the-debut",
         "mamsous-arabic",
         "narnia-the-magicians-nephew",
+        "pendulum",
         "river",
         "sonic-the-hedgehog-4",
         "the-beekeeper-2",
         "visitation"
       ],
-      "changed": "2026-12-23T22:00:13+02:00"
+      "changed": "2026-12-28T06:50:34+02:00"
     },
     "showtimes:city-centre-alexandria": {
       "hash": "a7d493f5e75e5bbf56f86119f5c455d9de7fd33c60f6baf9a00db318ba8ebe02",
@@ -1528,15 +1536,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-28T06:45:13+02:00"
+      "checked": "2026-12-28T06:50:34+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-28T06:45:13+02:00"
+      "checked": "2026-12-28T06:50:34+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-28T06:45:13+02:00"
+      "checked": "2026-12-28T06:50:34+02:00"
     }
   }
 }
