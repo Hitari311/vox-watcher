@@ -788,7 +788,8 @@
       "title": "Mamsous",
       "first_seen": "2026-11-04T08:05:10+02:00",
       "seen_in": {
-        "comingsoon": "2026-11-04T08:05:10+02:00"
+        "comingsoon": "2026-11-04T08:05:10+02:00",
+        "whatson": "2026-12-28T18:10:15+02:00"
       }
     },
     "uc-harfliler-muhur-turkish": {
@@ -1438,7 +1439,7 @@
   },
   "sources": {
     "whatson": {
-      "hash": "cb5222a6efdce116081cbc46a4730ae0b340e959b29bcad609ccb455a0bb211d",
+      "hash": "225db393f79de7cb3de7beed3a340a328f77729fcad088aa656a803e58a3e59c",
       "slugs": [
         "a-mouse-hunt-for-christmas",
         "al-deif-11-arabic",
@@ -1451,13 +1452,14 @@
         "jumanji-open-world",
         "king-hindi",
         "lela-bazit-khalis-arabic",
+        "mamsous-arabic",
         "matloub-3a2eleyain-arabic",
         "the-angry-birds-movie-3",
         "the-angry-birds-movie-3-arabic",
         "the-hunger-games-sunrise-on-the-reaping",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-23T19:55:16+02:00"
+      "changed": "2026-12-28T18:10:15+02:00"
     },
     "comingsoon": {
       "hash": "10ec64365a846c64e2221b2951272c5243be982dd898a8f86c74712ddfc73fc1",
@@ -1536,15 +1538,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-28T18:05:16+02:00"
+      "checked": "2026-12-28T18:10:15+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-28T18:05:16+02:00"
+      "checked": "2026-12-28T18:10:15+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-28T18:05:16+02:00"
+      "checked": "2026-12-28T18:10:15+02:00"
     }
   }
 }
