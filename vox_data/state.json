@@ -789,7 +789,8 @@
       "first_seen": "2026-11-04T08:05:10+02:00",
       "seen_in": {
         "comingsoon": "2026-11-04T08:05:10+02:00",
-        "whatson": "2026-12-28T18:10:15+02:00"
+        "whatson": "2026-12-28T18:10:15+02:00",
+        "showtimes:city-centre-almaza": "2026-12-28T18:15:33+02:00"
       }
     },
     "uc-harfliler-muhur-turkish": {
@@ -1493,7 +1494,7 @@
       "changed": "2026-12-25T09:45:34+02:00"
     },
     "showtimes:city-centre-almaza": {
-      "hash": "2d8e822b7320ef890271bdfa28303fb77e0e5c4a8612dc9c631ed8b07999fb34",
+      "hash": "b355787e49ca46865003296dd6b022d6cfc4e7e35f3f53867704663ab55b54e6",
       "slugs": [
         "al-deif-11-arabic",
         "avengers-doomsday",
@@ -1505,12 +1506,13 @@
         "jumanji-open-world",
         "king-hindi",
         "lela-bazit-khalis-arabic",
+        "mamsous-arabic",
         "matloub-3a2eleyain-arabic",
         "the-angry-birds-movie-3",
         "the-angry-birds-movie-3-arabic",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-24T14:05:18+02:00"
+      "changed": "2026-12-28T18:15:33+02:00"
     },
     "showtimes:mall-of-egypt": {
       "hash": "cb5222a6efdce116081cbc46a4730ae0b340e959b29bcad609ccb455a0bb211d",
@@ -1538,15 +1540,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-28T18:10:15+02:00"
+      "checked": "2026-12-28T18:15:33+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-28T18:10:15+02:00"
+      "checked": "2026-12-28T18:15:33+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-28T18:10:15+02:00"
+      "checked": "2026-12-28T18:15:33+02:00"
     }
   }
 }
