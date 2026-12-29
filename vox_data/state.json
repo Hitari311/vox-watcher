@@ -1462,13 +1462,12 @@
       "changed": "2026-12-29T12:18:23+02:00"
     },
     "comingsoon": {
-      "hash": "5f3a5dbeac57f8dd880c9af5769fe08089ba82b27d37e4cf905f58d5a0342723",
+      "hash": "874ebeb4fa74829beef4f8e4d40caa1e674909b142488f28921c2e444e531321",
       "slugs": [
         "artificial",
         "children-of-blood-and-bone",
         "day-drinker",
         "k-pop-the-debut",
-        "mamsous-arabic",
         "narnia-the-magicians-nephew",
         "pendulum",
         "river",
@@ -1476,7 +1475,7 @@
         "the-beekeeper-2",
         "visitation"
       ],
-      "changed": "2026-12-28T22:00:16+02:00"
+      "changed": "2026-12-29T22:00:14+02:00"
     },
     "showtimes:city-centre-alexandria": {
       "hash": "a16934515eb2b76225efba135d531b06c1b3f2a96bee9f34abcc9f820e60e68d",
@@ -1533,15 +1532,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-29T21:55:20+02:00"
+      "checked": "2026-12-29T22:00:14+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2027-01-05",
-      "checked": "2026-12-29T21:55:20+02:00"
+      "checked": "2026-12-29T22:00:14+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-29T21:55:20+02:00"
+      "checked": "2026-12-29T22:00:14+02:00"
     }
   }
 }
