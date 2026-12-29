@@ -1492,12 +1492,11 @@
       "changed": "2026-12-25T09:45:34+02:00"
     },
     "showtimes:city-centre-almaza": {
-      "hash": "b355787e49ca46865003296dd6b022d6cfc4e7e35f3f53867704663ab55b54e6",
+      "hash": "c1e4d0a8f538d97c5e9bb21c18aa7d8b987b71dca53b95776f6e78d22827f271",
       "slugs": [
         "al-deif-11-arabic",
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
-        "bts-world-tour-arirang-in-jakarta-live-viewing",
         "dune-part-three",
         "hadoota-arabic",
         "hexed",
@@ -1510,16 +1509,15 @@
         "the-angry-birds-movie-3-arabic",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-28T18:15:33+02:00"
+      "changed": "2026-12-29T14:10:14+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "cb5222a6efdce116081cbc46a4730ae0b340e959b29bcad609ccb455a0bb211d",
+      "hash": "f22367093badd0310496a431bde902e2a14d00ab084679e14eb7e5469172ee6e",
       "slugs": [
         "a-mouse-hunt-for-christmas",
         "al-deif-11-arabic",
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
-        "bts-world-tour-arirang-in-jakarta-live-viewing",
         "dune-part-three",
         "hadoota-arabic",
         "hexed",
@@ -1532,21 +1530,21 @@
         "the-hunger-games-sunrise-on-the-reaping",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-23T19:55:16+02:00"
+      "changed": "2026-12-29T14:10:14+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-29T14:05:17+02:00"
+      "checked": "2026-12-29T14:10:14+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-29T14:05:17+02:00"
+      "checked": "2026-12-29T14:10:14+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-29T14:05:17+02:00"
+      "checked": "2026-12-29T14:10:14+02:00"
     }
   }
 }
