@@ -1479,17 +1479,16 @@
       "changed": "2026-12-28T22:00:16+02:00"
     },
     "showtimes:city-centre-alexandria": {
-      "hash": "a7d493f5e75e5bbf56f86119f5c455d9de7fd33c60f6baf9a00db318ba8ebe02",
+      "hash": "a16934515eb2b76225efba135d531b06c1b3f2a96bee9f34abcc9f820e60e68d",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
-        "bts-world-tour-arirang-in-jakarta-live-viewing",
         "dune-part-three",
         "hadoota-arabic",
         "jumanji-open-world",
         "the-angry-birds-movie-3"
       ],
-      "changed": "2026-12-25T09:45:34+02:00"
+      "changed": "2026-12-29T14:15:12+02:00"
     },
     "showtimes:city-centre-almaza": {
       "hash": "c1e4d0a8f538d97c5e9bb21c18aa7d8b987b71dca53b95776f6e78d22827f271",
@@ -1536,15 +1535,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-29T14:10:14+02:00"
+      "checked": "2026-12-29T14:15:12+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-29T14:10:14+02:00"
+      "checked": "2026-12-29T14:15:12+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-29T14:10:14+02:00"
+      "checked": "2026-12-29T14:15:12+02:00"
     }
   }
 }
