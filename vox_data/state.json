@@ -1511,7 +1511,7 @@
       "changed": "2026-12-29T14:10:14+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "f22367093badd0310496a431bde902e2a14d00ab084679e14eb7e5469172ee6e",
+      "hash": "d59eb637ae92700c8a5d3c49b92c43bb282ce653864ae0df4a73023b6df99c7a",
       "slugs": [
         "a-mouse-hunt-for-christmas",
         "al-deif-11-arabic",
@@ -1525,25 +1525,24 @@
         "lela-bazit-khalis-arabic",
         "matloub-3a2eleyain-arabic",
         "the-angry-birds-movie-3",
-        "the-angry-birds-movie-3-arabic",
         "the-hunger-games-sunrise-on-the-reaping",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-29T16:10:14+02:00"
+      "changed": "2026-12-29T16:15:14+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-29T16:10:14+02:00"
+      "checked": "2026-12-29T16:15:14+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-29T16:10:14+02:00"
+      "checked": "2026-12-29T16:15:14+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-29T16:10:14+02:00"
+      "checked": "2026-12-29T16:15:14+02:00"
     }
   }
 }
