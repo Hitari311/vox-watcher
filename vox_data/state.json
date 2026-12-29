@@ -1491,7 +1491,7 @@
       "changed": "2026-12-29T14:15:12+02:00"
     },
     "showtimes:city-centre-almaza": {
-      "hash": "c1e4d0a8f538d97c5e9bb21c18aa7d8b987b71dca53b95776f6e78d22827f271",
+      "hash": "82b30e4ed16b098b87e705ef8e130ddef92eedf019b57a2df06aac0155ed4230",
       "slugs": [
         "al-deif-11-arabic",
         "avengers-doomsday",
@@ -1503,12 +1503,11 @@
         "king-hindi",
         "lela-bazit-khalis-arabic",
         "mamsous-arabic",
-        "matloub-3a2eleyain-arabic",
         "the-angry-birds-movie-3",
         "the-angry-birds-movie-3-arabic",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-29T14:10:14+02:00"
+      "changed": "2026-12-29T18:45:14+02:00"
     },
     "showtimes:mall-of-egypt": {
       "hash": "d59eb637ae92700c8a5d3c49b92c43bb282ce653864ae0df4a73023b6df99c7a",
@@ -1534,15 +1533,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-29T18:40:12+02:00"
+      "checked": "2026-12-29T18:45:14+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-29T18:40:12+02:00"
+      "checked": "2026-12-29T18:45:14+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-29T18:40:12+02:00"
+      "checked": "2026-12-29T18:45:14+02:00"
     }
   }
 }
