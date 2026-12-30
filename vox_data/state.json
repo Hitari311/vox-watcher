@@ -1508,7 +1508,7 @@
       "changed": "2026-12-30T18:55:15+02:00"
     },
     "showtimes:city-centre-almaza": {
-      "hash": "f30df1879a9c2746f31beab50d0741fdfd8c81dd31b777e0801acb73fe12cc84",
+      "hash": "460be5e7bf20632d290946bd1660831a72742e1ebe363268de839911c3b8d644",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1519,10 +1519,9 @@
         "king-hindi",
         "lela-bazit-khalis-arabic",
         "mamsous-arabic",
-        "the-angry-birds-movie-3",
-        "the-angry-birds-movie-3-arabic"
+        "the-angry-birds-movie-3"
       ],
-      "changed": "2026-12-30T17:45:16+02:00"
+      "changed": "2026-12-30T19:55:33+02:00"
     },
     "showtimes:mall-of-egypt": {
       "hash": "95097cd9b114ff63f21b5423cb9baedd7acc47d507f2816448d94bde6cf517ac",
@@ -1550,15 +1549,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2027-01-06",
-      "checked": "2026-12-30T19:50:26+02:00"
+      "checked": "2026-12-30T19:55:33+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2027-01-05",
-      "checked": "2026-12-30T19:50:26+02:00"
+      "checked": "2026-12-30T19:55:33+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2027-01-01",
-      "checked": "2026-12-30T19:50:26+02:00"
+      "checked": "2026-12-30T19:55:33+02:00"
     }
   }
 }
