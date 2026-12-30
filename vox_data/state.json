@@ -1486,16 +1486,17 @@
       "changed": "2026-12-30T09:25:34+02:00"
     },
     "showtimes:city-centre-alexandria": {
-      "hash": "1101d79bec884725ac1d07af221de6e67e8b331e31617be2765cd38d518e643e",
+      "hash": "fb78da33a5ccaeb3069f41707234075cf70dd523425e2fe54e712cd37e937b86",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
         "dune-part-three",
         "hadoota-arabic",
         "jumanji-open-world",
-        "mamsous-arabic"
+        "mamsous-arabic",
+        "the-angry-birds-movie-3"
       ],
-      "changed": "2026-12-30T15:15:14+02:00"
+      "changed": "2026-12-30T18:55:15+02:00"
     },
     "showtimes:city-centre-almaza": {
       "hash": "f30df1879a9c2746f31beab50d0741fdfd8c81dd31b777e0801acb73fe12cc84",
@@ -1515,7 +1516,7 @@
       "changed": "2026-12-30T17:45:16+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "d71b345570792a3b92f2c3723844563938f94fda35d528fb6dc184901bb3a5b7",
+      "hash": "b108e4b05930ab2dba2c339673309d60f0c1a2cb38573166b00fd03064234416",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1523,7 +1524,6 @@
         "hadoota-arabic",
         "hexed",
         "jumanji-open-world",
-        "king-hindi",
         "lela-bazit-khalis-arabic",
         "mamsous-arabic",
         "matloub-3a2eleyain-arabic",
@@ -1531,21 +1531,21 @@
         "the-hunger-games-sunrise-on-the-reaping",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-30T18:45:16+02:00"
+      "changed": "2026-12-30T18:55:15+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
-      "last_date": "2026-12-30",
-      "checked": "2026-12-30T18:50:13+02:00"
+      "last_date": "2027-01-06",
+      "checked": "2026-12-30T18:55:15+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2027-01-05",
-      "checked": "2026-12-30T18:50:13+02:00"
+      "checked": "2026-12-30T18:55:15+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-30T18:50:13+02:00"
+      "checked": "2026-12-30T18:55:15+02:00"
     }
   }
 }
