@@ -1436,6 +1436,13 @@
       "seen_in": {
         "comingsoon": "2026-12-28T06:50:34+02:00"
       }
+    },
+    "scorpion": {
+      "title": "Scorpion",
+      "first_seen": "2026-12-30T09:25:34+02:00",
+      "seen_in": {
+        "comingsoon": "2026-12-30T09:25:34+02:00"
+      }
     }
   },
   "sources": {
@@ -1462,20 +1469,22 @@
       "changed": "2026-12-29T12:18:23+02:00"
     },
     "comingsoon": {
-      "hash": "874ebeb4fa74829beef4f8e4d40caa1e674909b142488f28921c2e444e531321",
+      "hash": "4e859a8f8ef7f60b04201e3f6da1ff794ec8b3575e217a43a885347b59d41cca",
       "slugs": [
         "artificial",
         "children-of-blood-and-bone",
         "day-drinker",
         "k-pop-the-debut",
+        "monster-mia",
         "narnia-the-magicians-nephew",
         "pendulum",
         "river",
+        "scorpion",
         "sonic-the-hedgehog-4",
         "the-beekeeper-2",
         "visitation"
       ],
-      "changed": "2026-12-29T22:00:14+02:00"
+      "changed": "2026-12-30T09:25:34+02:00"
     },
     "showtimes:city-centre-alexandria": {
       "hash": "a16934515eb2b76225efba135d531b06c1b3f2a96bee9f34abcc9f820e60e68d",
@@ -1532,15 +1541,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-30T09:20:13+02:00"
+      "checked": "2026-12-30T09:25:34+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2027-01-05",
-      "checked": "2026-12-30T09:20:13+02:00"
+      "checked": "2026-12-30T09:25:34+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-30T09:20:13+02:00"
+      "checked": "2026-12-30T09:25:34+02:00"
     }
   }
 }
