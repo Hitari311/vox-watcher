@@ -1449,9 +1449,8 @@
   },
   "sources": {
     "whatson": {
-      "hash": "141eae3e0e74db004a5e60c1c172c6590bd7fefdcaddfe2b1e2152e0cd2c05e8",
+      "hash": "17af3668b13c3b2b1bd70d8b8e1b8ad73baacf10190e61316ffdffa557ed8097",
       "slugs": [
-        "al-deif-11-arabic",
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
         "dune-part-three",
@@ -1467,7 +1466,7 @@
         "the-hunger-games-sunrise-on-the-reaping",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-30T12:50:16+02:00"
+      "changed": "2026-12-30T16:45:15+02:00"
     },
     "comingsoon": {
       "hash": "4e859a8f8ef7f60b04201e3f6da1ff794ec8b3575e217a43a885347b59d41cca",
@@ -1542,15 +1541,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-30T16:40:12+02:00"
+      "checked": "2026-12-30T16:45:15+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2027-01-05",
-      "checked": "2026-12-30T16:40:12+02:00"
+      "checked": "2026-12-30T16:45:15+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-30T16:40:12+02:00"
+      "checked": "2026-12-30T16:45:15+02:00"
     }
   }
 }
