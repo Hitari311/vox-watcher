@@ -1284,7 +1284,8 @@
       "first_seen": "2026-11-30T08:00:10+02:00",
       "seen_in": {
         "comingsoon": "2026-11-30T08:00:10+02:00",
-        "showtimes:mall-of-egypt": "2026-12-30T19:15:19+02:00"
+        "showtimes:mall-of-egypt": "2026-12-30T19:15:19+02:00",
+        "whatson": "2026-12-30T19:25:18+02:00"
       }
     },
     "travellers-hell-arabic": {
@@ -1438,7 +1439,8 @@
       "first_seen": "2026-12-28T06:50:34+02:00",
       "seen_in": {
         "comingsoon": "2026-12-28T06:50:34+02:00",
-        "showtimes:mall-of-egypt": "2026-12-30T19:15:19+02:00"
+        "showtimes:mall-of-egypt": "2026-12-30T19:15:19+02:00",
+        "whatson": "2026-12-30T19:25:18+02:00"
       }
     },
     "scorpion": {
@@ -1446,13 +1448,14 @@
       "first_seen": "2026-12-30T09:25:34+02:00",
       "seen_in": {
         "comingsoon": "2026-12-30T09:25:34+02:00",
-        "showtimes:mall-of-egypt": "2026-12-30T19:15:19+02:00"
+        "showtimes:mall-of-egypt": "2026-12-30T19:15:19+02:00",
+        "whatson": "2026-12-30T19:25:18+02:00"
       }
     }
   },
   "sources": {
     "whatson": {
-      "hash": "8b152c747b0cf0fa4c9e9855351fb2fb4b765f0884276b124c7838d7845c7677",
+      "hash": "95097cd9b114ff63f21b5423cb9baedd7acc47d507f2816448d94bde6cf517ac",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
@@ -1463,11 +1466,15 @@
         "king-hindi",
         "lela-bazit-khalis-arabic",
         "mamsous-arabic",
+        "matloub-3a2eleyain-arabic",
+        "monster-mia",
+        "pendulum",
+        "scorpion",
         "the-angry-birds-movie-3",
         "the-hunger-games-sunrise-on-the-reaping",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-30T19:10:15+02:00"
+      "changed": "2026-12-30T19:25:18+02:00"
     },
     "comingsoon": {
       "hash": "4e859a8f8ef7f60b04201e3f6da1ff794ec8b3575e217a43a885347b59d41cca",
@@ -1543,15 +1550,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2027-01-06",
-      "checked": "2026-12-30T19:20:32+02:00"
+      "checked": "2026-12-30T19:25:18+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2027-01-05",
-      "checked": "2026-12-30T19:20:32+02:00"
+      "checked": "2026-12-30T19:25:18+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2027-01-01",
-      "checked": "2026-12-30T19:20:32+02:00"
+      "checked": "2026-12-30T19:25:18+02:00"
     }
   }
 }
