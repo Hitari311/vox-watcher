@@ -1515,9 +1515,8 @@
       "changed": "2026-12-30T17:45:16+02:00"
     },
     "showtimes:mall-of-egypt": {
-      "hash": "141eae3e0e74db004a5e60c1c172c6590bd7fefdcaddfe2b1e2152e0cd2c05e8",
+      "hash": "d71b345570792a3b92f2c3723844563938f94fda35d528fb6dc184901bb3a5b7",
       "slugs": [
-        "al-deif-11-arabic",
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
         "dune-part-three",
@@ -1529,25 +1528,24 @@
         "mamsous-arabic",
         "matloub-3a2eleyain-arabic",
         "the-angry-birds-movie-3",
-        "the-angry-birds-movie-3-arabic",
         "the-hunger-games-sunrise-on-the-reaping",
         "wala-kan-ala-el-bal-arabic"
       ],
-      "changed": "2026-12-30T15:00:13+02:00"
+      "changed": "2026-12-30T18:45:16+02:00"
     }
   },
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-30T18:40:21+02:00"
+      "checked": "2026-12-30T18:45:16+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2027-01-05",
-      "checked": "2026-12-30T18:40:21+02:00"
+      "checked": "2026-12-30T18:45:16+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-30T18:40:21+02:00"
+      "checked": "2026-12-30T18:45:16+02:00"
     }
   }
 }
