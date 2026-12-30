@@ -1557,3 +1557,5 @@ time_cairo,weekday,source,added,removed,last_modified,etag
 2026-12-30T18:55:36+02:00,Wednesday,showtimes:city-centre-alexandria,the-angry-birds-movie-3,,,
 2026-12-30T18:56:02+02:00,Wednesday,showtimes:mall-of-egypt,,king-hindi,,
 2026-12-30T19:10:15+02:00,Wednesday,whatson,,matloub-3a2eleyain-arabic,,
+2026-12-30T19:16:17+02:00,Wednesday,dates:mall-of-egypt,2026-12-31;2027-01-01,,,
+2026-12-30T19:16:17+02:00,Wednesday,showtimes:mall-of-egypt,king-hindi;monster-mia;pendulum;scorpion,,,
