@@ -791,7 +791,8 @@
         "comingsoon": "2026-11-04T08:05:10+02:00",
         "whatson": "2026-12-28T18:10:15+02:00",
         "showtimes:city-centre-almaza": "2026-12-28T18:15:33+02:00",
-        "showtimes:mall-of-egypt": "2026-12-30T13:00:18+02:00"
+        "showtimes:mall-of-egypt": "2026-12-30T13:00:18+02:00",
+        "showtimes:city-centre-alexandria": "2026-12-30T13:05:15+02:00"
       }
     },
     "uc-harfliler-muhur-turkish": {
@@ -1487,16 +1488,17 @@
       "changed": "2026-12-30T09:25:34+02:00"
     },
     "showtimes:city-centre-alexandria": {
-      "hash": "a16934515eb2b76225efba135d531b06c1b3f2a96bee9f34abcc9f820e60e68d",
+      "hash": "fb78da33a5ccaeb3069f41707234075cf70dd523425e2fe54e712cd37e937b86",
       "slugs": [
         "avengers-doomsday",
         "avengers-doomsday-infinity-vision",
         "dune-part-three",
         "hadoota-arabic",
         "jumanji-open-world",
+        "mamsous-arabic",
         "the-angry-birds-movie-3"
       ],
-      "changed": "2026-12-29T14:15:12+02:00"
+      "changed": "2026-12-30T13:05:15+02:00"
     },
     "showtimes:city-centre-almaza": {
       "hash": "82b30e4ed16b098b87e705ef8e130ddef92eedf019b57a2df06aac0155ed4230",
@@ -1543,15 +1545,15 @@
   "schedule": {
     "city-centre-alexandria": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-30T13:00:18+02:00"
+      "checked": "2026-12-30T13:05:15+02:00"
     },
     "city-centre-almaza": {
       "last_date": "2027-01-05",
-      "checked": "2026-12-30T13:00:18+02:00"
+      "checked": "2026-12-30T13:05:15+02:00"
     },
     "mall-of-egypt": {
       "last_date": "2026-12-30",
-      "checked": "2026-12-30T13:00:18+02:00"
+      "checked": "2026-12-30T13:05:15+02:00"
     }
   }
 }
